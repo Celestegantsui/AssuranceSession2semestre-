@@ -1,0 +1,977 @@
+﻿{
+  "Scenario": "Classification",
+  "DataSource": {
+    "Version": 3,
+    "EscapeCharacter": "\"",
+    "ReadMultiLines": false,
+    "KeepDiacritics": false,
+    "KeepPunctuations": false,
+    "AllowQuoting": false,
+    "Type": "TabularFile",
+    "FilePath": "C:\\Users\\DELL\\Downloads\\Sinistres_Assurance_Fraude_MLNET.csv",
+    "Delimiter": ",",
+    "DecimalMarker": ".",
+    "HasHeader": true,
+    "ColumnProperties": [
+      {
+        "ColumnName": "NumeroDossier",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "DateAccident",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "DateDeclaration",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "AgeConducteur",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Sexe",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "AnciennetePermis",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "TypeVehicule",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "MarqueVehicule",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Ville",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "MontantDeclareFCFA",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "DelaiDeclarationJours",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "NombreSinistresPrecedents",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "TypeContrat",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Circonstance",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "HeureAccident",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "JourSemaine",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Meteo",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "PresenceTemoin",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "RapportPolice",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Gestionnaire",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "Expert",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "CodeAgence",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "CouleurDossier",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "ScoreInterne",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "FraudeOuiNon",
+        "ColumnPurpose": "Label",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      }
+    ]
+  },
+  "Environment": {
+    "Type": "LocalCPU",
+    "Version": 1
+  },
+  "RunHistory": {
+    "Version": 3,
+    "Type": "Result",
+    "Trials": [
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeOva",
+        "Score": 0.54869079703220514,
+        "RuntimeInSeconds": 1.765,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * e15 * e22",
+          "e0": {
+            "OutputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ],
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ],
+            "InputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ]
+          },
+          "e10": {
+            "InputColumnName": "Meteo",
+            "OutputColumnName": "Meteo"
+          },
+          "e11": {
+            "InputColumnName": "Gestionnaire",
+            "OutputColumnName": "Gestionnaire"
+          },
+          "e12": {
+            "InputColumnName": "CodeAgence",
+            "OutputColumnName": "CodeAgence"
+          },
+          "e13": {
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier",
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne",
+              "NumeroDossier",
+              "DateAccident",
+              "DateDeclaration",
+              "TypeVehicule",
+              "MarqueVehicule",
+              "Ville",
+              "Circonstance",
+              "JourSemaine",
+              "Meteo",
+              "Gestionnaire",
+              "CodeAgence"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e14": {
+            "OutputColumnName": "FraudeOuiNon",
+            "InputColumnName": "FraudeOuiNon",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e15": {
+            "NumberOfLeaves": 6,
+            "MinimumExampleCountPerLeaf": 11,
+            "NumberOfTrees": 9,
+            "MaximumBinCountPerFeature": 401,
+            "FeatureFraction": 0.99999999,
+            "LearningRate": 0.51496412791356527,
+            "LabelColumnName": "FraudeOuiNon",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          },
+          "e2": {
+            "InputColumnName": "NumeroDossier",
+            "OutputColumnName": "NumeroDossier"
+          },
+          "e22": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e3": {
+            "InputColumnName": "DateAccident",
+            "OutputColumnName": "DateAccident"
+          },
+          "e4": {
+            "InputColumnName": "DateDeclaration",
+            "OutputColumnName": "DateDeclaration"
+          },
+          "e5": {
+            "InputColumnName": "TypeVehicule",
+            "OutputColumnName": "TypeVehicule"
+          },
+          "e6": {
+            "InputColumnName": "MarqueVehicule",
+            "OutputColumnName": "MarqueVehicule"
+          },
+          "e7": {
+            "InputColumnName": "Ville",
+            "OutputColumnName": "Ville"
+          },
+          "e8": {
+            "InputColumnName": "Circonstance",
+            "OutputColumnName": "Circonstance"
+          },
+          "e9": {
+            "InputColumnName": "JourSemaine",
+            "OutputColumnName": "JourSemaine"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeOva",
+        "Score": 0.54067027509695842,
+        "RuntimeInSeconds": 1.837,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * e15 * e22",
+          "e0": {
+            "OutputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ],
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ],
+            "InputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ]
+          },
+          "e10": {
+            "InputColumnName": "Meteo",
+            "OutputColumnName": "Meteo"
+          },
+          "e11": {
+            "InputColumnName": "Gestionnaire",
+            "OutputColumnName": "Gestionnaire"
+          },
+          "e12": {
+            "InputColumnName": "CodeAgence",
+            "OutputColumnName": "CodeAgence"
+          },
+          "e13": {
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier",
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne",
+              "NumeroDossier",
+              "DateAccident",
+              "DateDeclaration",
+              "TypeVehicule",
+              "MarqueVehicule",
+              "Ville",
+              "Circonstance",
+              "JourSemaine",
+              "Meteo",
+              "Gestionnaire",
+              "CodeAgence"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e14": {
+            "OutputColumnName": "FraudeOuiNon",
+            "InputColumnName": "FraudeOuiNon",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e15": {
+            "NumberOfLeaves": 14,
+            "MinimumExampleCountPerLeaf": 11,
+            "NumberOfTrees": 4,
+            "MaximumBinCountPerFeature": 473,
+            "FeatureFraction": 0.83021941193597737,
+            "LearningRate": 0.74854095758788441,
+            "LabelColumnName": "FraudeOuiNon",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          },
+          "e2": {
+            "InputColumnName": "NumeroDossier",
+            "OutputColumnName": "NumeroDossier"
+          },
+          "e22": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e3": {
+            "InputColumnName": "DateAccident",
+            "OutputColumnName": "DateAccident"
+          },
+          "e4": {
+            "InputColumnName": "DateDeclaration",
+            "OutputColumnName": "DateDeclaration"
+          },
+          "e5": {
+            "InputColumnName": "TypeVehicule",
+            "OutputColumnName": "TypeVehicule"
+          },
+          "e6": {
+            "InputColumnName": "MarqueVehicule",
+            "OutputColumnName": "MarqueVehicule"
+          },
+          "e7": {
+            "InputColumnName": "Ville",
+            "OutputColumnName": "Ville"
+          },
+          "e8": {
+            "InputColumnName": "Circonstance",
+            "OutputColumnName": "Circonstance"
+          },
+          "e9": {
+            "InputColumnName": "JourSemaine",
+            "OutputColumnName": "JourSemaine"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeOva",
+        "Score": 0.52856120902947523,
+        "RuntimeInSeconds": 1.726,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * e15 * e22",
+          "e0": {
+            "OutputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ],
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ],
+            "InputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ]
+          },
+          "e10": {
+            "InputColumnName": "Meteo",
+            "OutputColumnName": "Meteo"
+          },
+          "e11": {
+            "InputColumnName": "Gestionnaire",
+            "OutputColumnName": "Gestionnaire"
+          },
+          "e12": {
+            "InputColumnName": "CodeAgence",
+            "OutputColumnName": "CodeAgence"
+          },
+          "e13": {
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier",
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne",
+              "NumeroDossier",
+              "DateAccident",
+              "DateDeclaration",
+              "TypeVehicule",
+              "MarqueVehicule",
+              "Ville",
+              "Circonstance",
+              "JourSemaine",
+              "Meteo",
+              "Gestionnaire",
+              "CodeAgence"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e14": {
+            "OutputColumnName": "FraudeOuiNon",
+            "InputColumnName": "FraudeOuiNon",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e15": {
+            "NumberOfLeaves": 6,
+            "MinimumExampleCountPerLeaf": 17,
+            "NumberOfTrees": 5,
+            "MaximumBinCountPerFeature": 330,
+            "FeatureFraction": 0.99999999,
+            "LearningRate": 0.21045671743713143,
+            "LabelColumnName": "FraudeOuiNon",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          },
+          "e2": {
+            "InputColumnName": "NumeroDossier",
+            "OutputColumnName": "NumeroDossier"
+          },
+          "e22": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e3": {
+            "InputColumnName": "DateAccident",
+            "OutputColumnName": "DateAccident"
+          },
+          "e4": {
+            "InputColumnName": "DateDeclaration",
+            "OutputColumnName": "DateDeclaration"
+          },
+          "e5": {
+            "InputColumnName": "TypeVehicule",
+            "OutputColumnName": "TypeVehicule"
+          },
+          "e6": {
+            "InputColumnName": "MarqueVehicule",
+            "OutputColumnName": "MarqueVehicule"
+          },
+          "e7": {
+            "InputColumnName": "Ville",
+            "OutputColumnName": "Ville"
+          },
+          "e8": {
+            "InputColumnName": "Circonstance",
+            "OutputColumnName": "Circonstance"
+          },
+          "e9": {
+            "InputColumnName": "JourSemaine",
+            "OutputColumnName": "JourSemaine"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "LightGbmMulti",
+        "Score": 0.50197390276831,
+        "RuntimeInSeconds": 1.151,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * e17 * e22",
+          "e0": {
+            "OutputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ],
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ],
+            "InputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ]
+          },
+          "e10": {
+            "InputColumnName": "Meteo",
+            "OutputColumnName": "Meteo"
+          },
+          "e11": {
+            "InputColumnName": "Gestionnaire",
+            "OutputColumnName": "Gestionnaire"
+          },
+          "e12": {
+            "InputColumnName": "CodeAgence",
+            "OutputColumnName": "CodeAgence"
+          },
+          "e13": {
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier",
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne",
+              "NumeroDossier",
+              "DateAccident",
+              "DateDeclaration",
+              "TypeVehicule",
+              "MarqueVehicule",
+              "Ville",
+              "Circonstance",
+              "JourSemaine",
+              "Meteo",
+              "Gestionnaire",
+              "CodeAgence"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e14": {
+            "OutputColumnName": "FraudeOuiNon",
+            "InputColumnName": "FraudeOuiNon",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e17": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 20,
+            "LearningRate": 1.0,
+            "NumberOfTrees": 4,
+            "SubsampleFraction": 1.0,
+            "MaximumBinCountPerFeature": 254,
+            "FeatureFraction": 1.0,
+            "L1Regularization": 2E-10,
+            "L2Regularization": 1.0,
+            "LabelColumnName": "FraudeOuiNon",
+            "FeatureColumnName": "Features"
+          },
+          "e2": {
+            "InputColumnName": "NumeroDossier",
+            "OutputColumnName": "NumeroDossier"
+          },
+          "e22": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e3": {
+            "InputColumnName": "DateAccident",
+            "OutputColumnName": "DateAccident"
+          },
+          "e4": {
+            "InputColumnName": "DateDeclaration",
+            "OutputColumnName": "DateDeclaration"
+          },
+          "e5": {
+            "InputColumnName": "TypeVehicule",
+            "OutputColumnName": "TypeVehicule"
+          },
+          "e6": {
+            "InputColumnName": "MarqueVehicule",
+            "OutputColumnName": "MarqueVehicule"
+          },
+          "e7": {
+            "InputColumnName": "Ville",
+            "OutputColumnName": "Ville"
+          },
+          "e8": {
+            "InputColumnName": "Circonstance",
+            "OutputColumnName": "Circonstance"
+          },
+          "e9": {
+            "InputColumnName": "JourSemaine",
+            "OutputColumnName": "JourSemaine"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastTreeOva",
+        "Score": 0.49736842105263157,
+        "RuntimeInSeconds": 2.509,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * e15 * e22",
+          "e0": {
+            "OutputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ],
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ],
+            "InputColumnNames": [
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne"
+            ]
+          },
+          "e10": {
+            "InputColumnName": "Meteo",
+            "OutputColumnName": "Meteo"
+          },
+          "e11": {
+            "InputColumnName": "Gestionnaire",
+            "OutputColumnName": "Gestionnaire"
+          },
+          "e12": {
+            "InputColumnName": "CodeAgence",
+            "OutputColumnName": "CodeAgence"
+          },
+          "e13": {
+            "InputColumnNames": [
+              "Sexe",
+              "TypeContrat",
+              "PresenceTemoin",
+              "RapportPolice",
+              "Expert",
+              "CouleurDossier",
+              "AgeConducteur",
+              "AnciennetePermis",
+              "MontantDeclareFCFA",
+              "DelaiDeclarationJours",
+              "NombreSinistresPrecedents",
+              "HeureAccident",
+              "ScoreInterne",
+              "NumeroDossier",
+              "DateAccident",
+              "DateDeclaration",
+              "TypeVehicule",
+              "MarqueVehicule",
+              "Ville",
+              "Circonstance",
+              "JourSemaine",
+              "Meteo",
+              "Gestionnaire",
+              "CodeAgence"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e14": {
+            "OutputColumnName": "FraudeOuiNon",
+            "InputColumnName": "FraudeOuiNon",
+            "AddKeyValueAnnotationsAsText": false
+          },
+          "e15": {
+            "NumberOfLeaves": 4,
+            "MinimumExampleCountPerLeaf": 20,
+            "NumberOfTrees": 4,
+            "MaximumBinCountPerFeature": 254,
+            "FeatureFraction": 1.0,
+            "LearningRate": 0.099999999999999978,
+            "LabelColumnName": "FraudeOuiNon",
+            "FeatureColumnName": "Features",
+            "DiskTranspose": false
+          },
+          "e2": {
+            "InputColumnName": "NumeroDossier",
+            "OutputColumnName": "NumeroDossier"
+          },
+          "e22": {
+            "OutputColumnName": "PredictedLabel",
+            "InputColumnName": "PredictedLabel"
+          },
+          "e3": {
+            "InputColumnName": "DateAccident",
+            "OutputColumnName": "DateAccident"
+          },
+          "e4": {
+            "InputColumnName": "DateDeclaration",
+            "OutputColumnName": "DateDeclaration"
+          },
+          "e5": {
+            "InputColumnName": "TypeVehicule",
+            "OutputColumnName": "TypeVehicule"
+          },
+          "e6": {
+            "InputColumnName": "MarqueVehicule",
+            "OutputColumnName": "MarqueVehicule"
+          },
+          "e7": {
+            "InputColumnName": "Ville",
+            "OutputColumnName": "Ville"
+          },
+          "e8": {
+            "InputColumnName": "Circonstance",
+            "OutputColumnName": "Circonstance"
+          },
+          "e9": {
+            "InputColumnName": "JourSemaine",
+            "OutputColumnName": "JourSemaine"
+          }
+        }
+      }
+    ],
+    "Estimators": {
+      "e0": "OneHotEncoding",
+      "e1": "ReplaceMissingValues",
+      "e2": "FeaturizeText",
+      "e3": "FeaturizeText",
+      "e4": "FeaturizeText",
+      "e5": "FeaturizeText",
+      "e6": "FeaturizeText",
+      "e7": "FeaturizeText",
+      "e8": "FeaturizeText",
+      "e9": "FeaturizeText",
+      "e10": "FeaturizeText",
+      "e11": "FeaturizeText",
+      "e12": "FeaturizeText",
+      "e13": "Concatenate",
+      "e14": "MapValueToKey",
+      "e15": "FastTreeOva",
+      "e16": "FastForestOva",
+      "e17": "LightGbmMulti",
+      "e18": "LbfgsLogisticRegressionOva",
+      "e19": "LbfgsMaximumEntropyMulti",
+      "e20": "SdcaMaximumEntropyMulti",
+      "e21": "SdcaLogisticRegressionOva",
+      "e22": "MapKeyToValue"
+    },
+    "Schema": "e0 * e1 * e2 * e3 * e4 * e5 * e6 * e7 * e8 * e9 * e10 * e11 * e12 * e13 * e14 * (e15 + e16 + e17 + e18 + e19 + e20 + e21) * e22",
+    "MetricName": "MacroAccuracy",
+    "ModelFilePath": "C:\\Users\\DELL\\source\\repos\\AssuranceAPP\\AssuranceAPP\\MLModel1.mlnet"
+  },
+  "Type": "TrainingConfig",
+  "Version": 5,
+  "TrainingOption": {
+    "Version": 2,
+    "Subsampling": false,
+    "Type": "ClassificationTrainingOption",
+    "TrainingTime": 10,
+    "LabelColumn": "FraudeOuiNon",
+    "ValidationOption": {
+      "Version": 0,
+      "Type": "CrossValidationValidationOption",
+      "NumberOfFolds": 5
+    }
+  }
+}

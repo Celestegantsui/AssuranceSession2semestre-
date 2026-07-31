@@ -1,0 +1,646 @@
+﻿NumeroDossier,DateAccident,DateDeclaration,AgeConducteur,Sexe,AnciennetePermis,TypeVehicule,MarqueVehicule,Ville,MontantDeclareFCFA,DelaiDeclarationJours,NombreSinistresPrecedents,TypeContrat,Circonstance,HeureAccident,JourSemaine,Meteo,PresenceTemoin,RapportPolice,Gestionnaire,Expert,CodeAgence,CouleurDossier,ScoreInterne,FraudeOuiNon
+SIN-2026-00399,2025-08-17,2025-08-21,33,Homme,17,SUV,Peugeot,Ouesso,2625000,4,1,Tous risques,Collision,12,Dimanche,,Oui,Non,Kouka,Cabinet Horizon,NKY-01,Vert,6,Non
+SIN-2025-00550,2026-03-28,2026-03-31,50,Homme,28,Utilitaire,Kia,Brazzaville,105000,3,0,Tous risques,Bris de glace,13,Samedi,Soleil,Non,Non,Nsona,Cabinet Atlas,PNR-01,Blanc,6,Non
+SIN-2025-00454,2025-04-26,2025-04-26,30,Femme,4,SUV,Mitsubishi,Nkayi,3130000,0,0,Intermédiaire,Collision,20,Samedi,Soleil,Non,Non,Mabiala,Mavoungou & Associés,NKY-01,Blanc,1,Non
+SIN-2026-00553,2025-11-20,2025-12-02,20,Femme,3,Tout-terrain,Suzuki,Pointe-Noire,2885000,12,1,Tiers,Collision,20,Jeudi,Nuit claire,Oui,Oui,Bouiti,Cabinet Atlas,BZV-02,Jaune,13,Oui
+SIN-2026-00331,2026-03-21,2026-03-29,69,Homme,79,Berline,Toyota,Pointe-Noire,975000,8,0,Tiers,Collision,12,Samedi,Soleil,Oui,Non,Nsona,Mavoungou & Associés,PNR-02,Rouge,1,Non
+SIN-2026-00149,2026-03-04,2026-03-16,53,Femme,37,SUV,Renault,Dolisie,2885000,12,2,Tiers,Vol,16,Mercredi,Pluie,Non,Oui,Bouiti,Cabinet Atlas,NKY-01,Bleu,37,Non
+SIN-2026-00195,2025-06-06,2025-06-22,41,Homme,17,berline,Toyota,Brazzaville,1120000,16,0,Tous risques,Vol,21,Vendredi,Pluie,Oui,Non,Ngoma,Expertise Centrale,BZV-01,Rouge,24,Non
+SIN-2025-00482,2025-08-27,2025-09-07,33,Homme,8,SUV,Ford,Oyo,1365000,11,2,Intermédiaire,Sortie de route,2,Mercredi,Soleil,Oui,Non,Mabiala,Mavoungou & Associés,DOL-01,Blanc,11,Non
+SIN-2025-00098,2025-06-06,2025-06-06,55,Homme,33,Moto,Hyundai,Pointe-Noire,75000,0,2,Intermédiaire,Bris de glace,16,Vendredi,,Non,Oui,Massengo,Cabinet Atlas,BZV-01,Vert,1,Non
+SIN-2025-00402,2026-04-05,2026-04-07,19,Homme,3,Citadine,Mercedes,Pointe-Noire,735000,2,1,Tous risques,Dégât naturel,0,Dimanche,Brouillard,Oui,Non,Mouandza,Expertise Centrale,DOL-01,Blanc,21,Oui
+SIN-2026-00297,2026-03-15,2026-03-20,46,Homme,28,Berline,Renault,Pointe-Noire,315000,5,1,Intermédiaire,Vandalisme,1,Dimanche,Pluie,Oui,Oui,Ngoma,Cabinet Atlas,NKY-01,Jaune,1,Non
+SIN-2026-00571,2025-12-28,2026-01-01,23,Homme,0,CITADINE,Kia,Dolisie,140000,4,0,Intermédiaire,Bris de glace,14,Dimanche,Pluie,Non,Non,Mabiala,Cabinet Horizon,BZV-02,Rouge,7,Non
+SIN-2025-00056,2026-04-06,2026-04-06,39,Femme,22,Berline,Renault,Brazzaville,1800000,0,0,Tiers,Vol,22,Lundi,Soleil,Non,Oui,Kouka,Cabinet Horizon,BZV-02,Jaune,1,Non
+SIN-2026-00501,2026-06-23,2026-06-26,20,Femme,4,SUV,Peugeot,Dolisie,2710000,3,0,Tiers,Collision,9,Mardi,Soleil,Non,Oui,Okemba,Cabinet Atlas,PNR-01,Blanc,11,Non
+SIN-2025-00578,2025-06-13,2025-06-23,31,Femme,12,4x4,Nissan,PNR,3350000,10,0,Tiers,Sortie de route,12,Vendredi,Pluie,Oui,Non,Bouiti,Cabinet Atlas,BZV-02,Jaune,2,Oui
+SIN-2026-00143,2025-04-25,2025-05-09,37,Homme,19,Camion,Renault,Brazzaville,1520000,14,1,Tous risques,Collision,23,Vendredi,Nuit claire,Non,Non,Mabiala,Expertise Centrale,NKY-01,Jaune,57,Oui
+SIN-2025-00566,2025-06-14,2025-06-18,30,Femme,14,Camion,Ford,Pointe-Noire,475000,4,5,Tous risques,Bris de glace,10,Samedi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,NKY-01,Blanc,36,Non
+SIN-2025-00140,2026-01-10,2026-01-11,27,Femme,11,SUV,Mercedes,Pointe-Noire,980000,1,1,Tiers,Vandalisme,5,Samedi,Soleil,Non,Oui,Okemba,Expertise Centrale,PNR-02,Rouge,6,Non
+SIN-2025-00548,2025-04-15,2025-04-16,33,Femme,,Berline,Ford,Brazzaville,4220000,1,2,Intermédiaire,Vol,19,Mardi,Soleil,Oui,Oui,Mabiala,Cabinet Horizon,BZV-02,Vert,9,Non
+SIN-2025-00358,2026-05-10,2026-05-10,52,Femme,33,Berline,Kia,Pointe-Noire,1545000,0,1,Tous risques,Collision,17,Dimanche,Pluie,Oui,Oui,Mouandza,Mavoungou & Associés,PNR-02,Vert,1,Non
+SIN-2026-00405,2025-09-19,2025-09-30,34,Femme,17,Utilitaire,Kia,Brazzaville,1055000,11,7,Tiers,Collision,21,Vendredi,Nuit claire,Non,Non,Ngoma,Mavoungou & Associés,NKY-01,Rouge,57,Oui
+SIN-2026-00373,2025-07-10,2025-07-15,41,Femme,18,Berline,Peugeot,Brazzaville,1045000,5,1,Tiers,Collision,20,Jeudi,Soleil,Non,Oui,Massengo,Mavoungou & Associés,DOL-01,Jaune,12,Non
+SIN-2026-00537,2026-05-03,2026-05-03,41,Homme,25,SUV,Toyota,Dolisie,2680000,0,0,Intermédiaire,Collision,1,Dimanche,Pluie,Non,Non,Nsona,Mavoungou & Associés,PNR-02,Bleu,29,Non
+SIN-2025-00446,2025-03-20,2025-03-21,28,Homme,12,Citadine,Toyota,PNR,440000,1,1,Tous risques,Vandalisme,19,Jeudi,Orage,Oui,Non,Mouandza,Expert Congo,DOL-01,Jaune,9,Non
+SIN-2026-00357,2026-05-10,2026-05-17,56,Homme,30,Utilitaire,Hyundai,Pointe-Noire,2075000,7,0,Tiers,Collision,5,Dimanche,Pluie,Non,Oui,Massengo,Expert Congo,BZV-01,Rouge,13,Oui
+SIN-2026-00491,2025-10-25,2025-10-28,18,Femme,2,SUV,Toyota,Pointe-Noire,1625000,3,0,Tiers,Collision,18,Samedi,Nuit claire,Oui,Non,Mabiala,Mavoungou & Associés,PNR-01,Vert,18,Non
+SIN-2026-00047,2025-09-28,2025-10-03,38,Femme,4,Utilitaire,Kia,Pointe-Noire,1510000,5,0,Tiers,Collision,9,Dimanche,Pluie,Non,Oui,Kouka,Cabinet Horizon,NKY-01,Bleu,8,Non
+SIN-2025-00612,2025-03-10,2025-03-15,50,Homme,34,Citadine,Peugeot,Brazzaville,880000,5,1,Intermédiaire,Collision,8,Lundi,Soleil,Oui,Non,Massengo,Cabinet Horizon,PNR-01,Bleu,9,Non
+SIN-2026-00579,2025-01-28,2025-01-29,44,Homme,14,SUV,Mercedes,Pointe-Noire,940000,1,3,Tiers,Collision,10,Mardi,Brouillard,Non,Oui,Nsona,Mavoungou & Associés,BZV-01,Vert,7,Non
+SIN-2025-00258,2025-05-30,2025-06-01,20,Femme,0,Citadine,Renault,Brazzaville,95000,2,0,Tous risques,Bris de glace,16,Vendredi,Soleil,Non,Non,Kouka,Cabinet Horizon,BZV-01,Blanc,6,Non
+SIN-2025-00396,2026-06-07,2026-06-16,62,Femme,46,Berline,Toyota,Brazzaville,1800000,9,0,Tiers,Incendie,21,Dimanche,Soleil,Oui,Oui,Ngoma,Expertise Centrale,BZV-01,Blanc,10,Non
+SIN-2026-00023,2025-02-25,2025-03-15,68,Femme,52,SUV,Kia,Nkayi,2765000,18,0,Tous risques,Sortie de route,0,Mardi,Pluie,Non,Oui,Massengo,Expert Congo,BZV-01,Blanc,19,Oui
+SIN-2026-00219,2026-04-06,2026-04-11,30,Homme,2,Berline,Ford,Pointe-Noire,2465000,5,0,Tiers,Vol,16,Lundi,Pluie,Non,Oui,Ngoma,Cabinet Atlas,BZV-02,Bleu,11,Non
+SIN-2025-00304,2025-08-08,2025-08-15,49,Homme,22,Utilitaire,Suzuki,Nkayi,590000,7,0,Intermédiaire,Vandalisme,4,Vendredi,Soleil,Non,Non,Okemba,Cabinet Atlas,DOL-01,Jaune,31,Non
+SIN-2026-00263,2025-07-23,2025-07-23,35,Femme,17,Utilitaire,Kia,Brazzaville,1530000,0,2,Intermédiaire,Collision,1,Mercredi,Orage,Non,Oui,Bouiti,Mavoungou & Associés,BZV-02,Blanc,8,Non
+SIN-2026-00103,2025-01-16,2025-01-29,47,Homme,29,Berline,Ford,Pointe-Noire,765000,13,2,Tous risques,Vandalisme,18,Jeudi,Pluie,Non,Non,Mabiala,Mavoungou & Associés,BZV-01,Blanc,35,Oui
+SIN-2026-00449,2026-04-26,2026-04-29,26,Homme,10,Citadine,Kia,Nkayi,355000,3,3,Tiers,Dégât naturel,13,Dimanche,Soleil,Non,Non,Ngoma,Cabinet Atlas,BZV-01,Blanc,14,Non
+SIN-2026-00591,2025-07-02,2025-07-02,48,Femme,25,Moto,Ford,Pointe-Noire,445000,0,1,Tiers,Dégât naturel,17,Mercredi,Soleil,Oui,Non,Nsona,Cabinet Atlas,BZV-01,Rouge,5,Non
+SIN-2025-00590,2025-11-19,2025-11-21,18,Femme,2,Berline,Peugeot,Ouesso,1880000,2,0,Tous risques,Vol,3,Mercredi,Soleil,Non,Oui,Mouandza,Mavoungou & Associés,DOL-01,Rouge,1,Non
+SIN-2026-00161,2025-09-30,2025-10-18,40,Femme,21,4x4,Renault,Brazzaville,1670000,18,4,Tous risques,Dégât naturel,0,Mardi,Pluie,Non,Non,Mouandza,Cabinet Horizon,NKY-01,Blanc,79,Non
+SIN-2025-00408,2025-07-17,2025-07-18,48,Femme,27,4x4,Hyundai,,1370000,1,2,Intermédiaire,Collision,13,Jeudi,Pluie,Oui,Oui,Okemba,Expert Congo,PNR-02,Rouge,12,Non
+SIN-2025-00426,2025-05-21,2025-05-30,18,Homme,0,Citadine,Peugeot,Ouesso,825000,9,0,Tous risques,Sortie de route,10,Mercredi,Pluie,Oui,Non,Nsona,Cabinet Atlas,BZV-02,Blanc,1,Non
+SIN-2026-00213,2025-09-22,2025-10-01,43,Homme,27,citadine,Suzuki,Nkayi,3165000,9,25,Tous risques,Incendie,10,Lundi,Soleil,Non,Oui,Mabiala,Expertise Centrale,PNR-02,Jaune,23,Non
+SIN-2025-00168,2025-03-18,2025-03-20,20,Homme,0,Moto,Hyundai,Dolisie,890000,2,2,Tous risques,Vol,16,Mardi,Brouillard,Oui,Oui,Mabiala,Cabinet Atlas,NKY-01,Bleu,17,Oui
+SIN-2025-00410,2026-04-05,2026-04-08,41,Homme,24,Berline,Peugeot,Brazzaville,1225000,3,0,Tous risques,Collision,14,Dimanche,Brouillard,Oui,Non,Okemba,Expertise Centrale,NKY-01,Blanc,1,Non
+SIN-2025-00594,2025-02-08,2025-02-08,43,Homme,25,Berline,Renault,Brazzaville,200000,0,2,Tiers,Bris de glace,16,Samedi,Soleil,Non,Oui,Ngoma,Expertise Centrale,PNR-02,Jaune,15,Non
+SIN-2026-00209,2025-05-13,2025-05-19,45,Homme,19,Utilitaire,Renault,Oyo,380000,6,0,Tiers,Vandalisme,1,Mardi,Soleil,Non,Non,Mouandza,Cabinet Horizon,BZV-01,Bleu,10,Oui
+SIN-2025-00104,2025-11-22,2025-11-24,40,Homme,8,SUV,Renault,Pointe-Noire,3150000,2,0,Tous risques,Incendie,20,Samedi,Pluie,Oui,Oui,Ngoma,Expert Congo,DOL-01,Rouge,7,Non
+SIN-2026-00565,2026-06-16,2026-06-23,38,Femme,22,Utilitaire,Mitsubishi,Pointe-Noire,725000,7,0,Tous risques,Collision,12,Mardi,Soleil,Non,Non,Kouka,Expert Congo,BZV-01,Rouge,18,Oui
+SIN-2025-00046,2026-03-25,2026-04-11,44,Homme,28,Utilitaire,Kia,Nkayi,2915000,17,0,Tous risques,Sortie de route,19,Mercredi,Soleil,Non,Non,Massengo,Cabinet Horizon,NKY-01,Vert,10,Non
+SIN-2025-00530,2025-01-28,2025-02-14,28,Homme,11,4x4,Kia,Brazzaville,1125000,17,2,Tiers,Vandalisme,15,Mardi,Nuit claire,Non,Non,,Cabinet Atlas,BZV-01,Vert,28,Non
+SIN-2026-00381,2025-03-28,2025-03-31,46,Homme,22,Moto,Renault,Ouesso,240000,3,0,Tiers,Collision,14,Vendredi,Nuit claire,Oui,Non,Mouandza,Cabinet Horizon,NKY-01,Jaune,8,Non
+SIN-2026-00259,2026-01-24,2026-01-24,37,Homme,10,Moto,Hyundai,Ouesso,75000,0,0,Tous risques,Bris de glace,17,Samedi,Soleil,Oui,Oui,Bouiti,Cabinet Horizon,PNR-01,Vert,10,Non
+SIN-2025-00252,2026-04-30,2026-05-05,39,Femme,15,Berline,Mercedes,Brazzaville,850000,5,1,Intermédiaire,Vandalisme,8,Jeudi,Soleil,Non,Non,Bouiti,Cabinet Horizon,PNR-02,Blanc,16,Non
+SIN-2026-00029,2026-01-10,2026-01-15,44,Homme,,Camion,Suzuki,Nkayi,5410000,5,0,Tiers,Vol,3,Samedi,Pluie,Non,Oui,Mouandza,Expertise Centrale,BZV-01,Bleu,2,Oui
+SIN-2025-00120,2025-03-17,2025-04-02,40,Femme,15,Citadine,Ford,Pointe-Noire,1005000,16,2,Tiers,Collision,20,Lundi,Nuit claire,Non,Oui,Ngoma,Expertise Centrale,DOL-01,Bleu,30,Oui
+SIN-2026-00031,2025-09-23,2025-09-23,43,Homme,20,SUV,Ford,Brazzaville,2980000,0,3,Intermédiaire,Sortie de route,5,Mardi,Nuit claire,Non,Non,Bouiti,Cabinet Horizon,BZV-02,Blanc,1,Non
+SIN-2025-00540,2025-07-03,2025-07-06,47,Homme,28,Citadine,Peugeot,Pointe-Noire,630000,3,0,Tiers,Collision,15,Jeudi,Soleil,Oui,Oui,Mouandza,Cabinet Atlas,PNR-01,Rouge,9,Non
+SIN-2026-00495,2025-01-07,2025-01-13,62,Femme,46,Berline,Mitsubishi,Pointe-Noire,1340000,6,0,Intermédiaire,Sortie de route,5,Mardi,Soleil,Non,Oui,Mouandza,Expert Congo,PNR-01,Vert,31,Non
+SIN-2025-00022,2025-06-25,2025-06-27,50,Femme,34,Berline,Peugeot,Pointe-Noire,145000,2,0,Tous risques,Bris de glace,8,Mercredi,Soleil,Non,Oui,Nsona,Expert Congo,NKY-01,Vert,1,Non
+SIN-2026-00397,2025-03-19,2025-03-24,35,Femme,15,SUV,Hyundai,Pointe-Noire,1200000,5,0,Tous risques,Dégât naturel,2,Mercredi,Nuit claire,Non,Oui,Mouandza,Cabinet Atlas,BZV-01,Bleu,1,Non
+SIN-2025-00280,2025-10-12,2025-10-23,47,Homme,26,citadine,Ford,Braza,660000,11,0,Tiers,Collision,1,Dimanche,Soleil,Non,Non,Bouiti,Expertise Centrale,PNR-02,Blanc,1,Non
+SIN-2025-00326,2025-06-27,2025-06-27,24,Femme,8,SUV,Suzuki,Pointe-Noire,2595000,0,0,Tiers,Vol,21,Vendredi,Soleil,Oui,Oui,Massengo,Cabinet Horizon,PNR-02,Vert,16,Non
+SIN-2025-00306,2025-01-24,2025-03-05,49,Homme,28,Utilitaire,Suzuki,Pointe-Noire,615000,40,2,Tiers,Collision,3,Vendredi,Soleil,Oui,Non,Nsona,Cabinet Horizon,DOL-01,Bleu,49,Non
+SIN-2025-00424,2026-05-05,2026-05-05,42,Femme,26,Citadine,Kia,Brazza,825000,0,0,Tiers,Collision,11,Mardi,Soleil,Non,Oui,Mabiala,Expertise Centrale,DOL-01,Bleu,1,Non
+SIN-2026-00517,2025-11-11,2025-11-17,61,Homme,,Citadine,Kia,Brazzaville,860000,6,0,Intermédiaire,Collision,12,Mardi,Soleil,Oui,Non,Massengo,Mavoungou & Associés,NKY-01,Vert,1,Non
+SIN-2026-00487,2025-01-20,2025-02-03,27,Homme,0,Berline,Mercedes,Brazzaville,920000,14,0,Intermédiaire,Collision,2,Lundi,Pluie,Non,Non,Massengo,Expert Congo,PNR-02,Jaune,3,Non
+SIN-2025-00318,2025-06-08,2025-06-11,21,Homme,0,Utilitaire,Mitsubishi,Brazzaville,2615000,3,0,Tous risques,Vol,7,Dimanche,Soleil,Oui,Oui,Kouka,Cabinet Atlas,DOL-01,Vert,1,Non
+SIN-2026-00341,2025-08-14,2025-08-14,42,Femme,25,Berline,Toyota,Pointe-Noire,1795000,0,1,Tous risques,Sortie de route,1,Jeudi,Soleil,Non,Oui,Ngoma,Cabinet Horizon,BZV-02,Rouge,29,Non
+SIN-2025-00232,2025-06-16,2025-06-17,,Femme,28,Utilitaire,Hyundai,Pointe-Noire,990000,1,0,Intermédiaire,Vandalisme,9,Lundi,Soleil,Non,Oui,Kouka,Cabinet Horizon,BZV-02,Jaune,5,Non
+SIN-2026-00045,2025-07-26,2025-07-28,43,Homme,14,CAMION,Renault,Brazzaville,4505000,2,0,Tiers,Collision,17,Samedi,Soleil,Oui,Non,Okemba,Cabinet Horizon,DOL-01,Blanc,13,Non
+SIN-2026-00211,2025-09-05,2025-09-05,51,Homme,35,UTILITAIRE,Toyota,Dolisie,110000,0,0,Tiers,Bris de glace,10,Vendredi,Orage,Non,Non,Kouka,Mavoungou & Associés,PNR-02,Jaune,1,Non
+SIN-2026-00603,2025-06-20,2025-07-03,45,Homme,29,Berline,Peugeot,Pointe-Noire,2575000,13,0,Tous risques,Vol,22,Vendredi,Pluie,Oui,Oui,Ngoma,Cabinet Horizon,PNR-02,Blanc,15,Non
+SIN-2025-00516,2025-07-14,2025-07-17,,Homme,14,Berline,Toyota,Brazzaville,780000,3,6,Tiers,Collision,4,Lundi,Soleil,Oui,Non,Ngoma,Expertise Centrale,NKY-01,Blanc,26,Non
+SIN-2026-00309,2026-01-17,2026-01-17,42,Femme,26,Berline,Toyota,Pointe-Noire,3955000,0,3,Tous risques,Vol,20,Samedi,Soleil,Oui,,Nsona,Mavoungou & Associés,PNR-02,Rouge,14,Non
+SIN-2025-00580,2025-04-09,2025-04-23,30,Femme,13,SUV,Renault,Brazzaville,1035000,14,1,Tous risques,Collision,19,Mercredi,Soleil,Non,Oui,Massengo,Cabinet Atlas,PNR-01,Vert,18,Non
+SIN-2025-00348,2026-06-12,2026-06-14,56,Homme,40,Citadine,Suzuki,PNR,1485000,2,3,Tiers,Incendie,23,Vendredi,Nuit claire,Oui,Oui,Massengo,Cabinet Atlas,NKY-01,Rouge,11,Non
+SIN-2025-00070,2026-04-17,2026-04-22,20,Femme,4,4x4,Kia,Brazza,5905000,5,0,Intermédiaire,Vol,7,Vendredi,Pluie,Oui,Oui,,Expert Congo,BZV-01,Jaune,7,Non
+SIN-2025-00260,2026-04-12,2026-04-12,47,Femme,30,suv,Renault,Pointe-Noire,2360000,0,0,Intermédiaire,Sortie de route,4,Dimanche,Orage,Non,Non,Kouka,Mavoungou & Associés,NKY-01,Bleu,1,Non
+SIN-2026-00181,2025-09-10,2025-09-12,51,Homme,35,Moto,Mitsubishi,Nkayi,1100000,2,0,Tous risques,Collision,1,Mercredi,Soleil,Oui,Oui,Ngoma,Mavoungou & Associés,BZV-02,Vert,4,Non
+SIN-2025-00606,2025-12-13,2025-12-21,46,Femme,28,Utilitaire,Hyundai,Ouesso,2425000,8,0,Intermédiaire,Collision,10,Samedi,Soleil,Non,Non,Bouiti,Expert Congo,BZV-01,Rouge,1,Non
+SIN-2026-00371,2025-01-20,2025-01-25,53,Femme,28,4x4,Renault,Brazzaville,7815000,5,1,Tous risques,Vol,21,Lundi,Soleil,,Oui,Okemba,Mavoungou & Associés,NKY-01,Vert,6,Oui
+SIN-2025-00522,2025-07-05,2025-07-09,55,Homme,26,Utilitaire,Mercedes,Pointe-Noire,285000,4,1,Tiers,Bris de glace,21,Samedi,Soleil,Non,Oui,,Mavoungou & Associés,DOL-01,Bleu,12,Non
+SIN-2026-00543,2025-09-15,2025-09-22,40,Homme,23,Utilitaire,Toyota,Brazzaville,1625000,7,0,Tiers,Sortie de route,6,Lundi,Soleil,Oui,Oui,Mabiala,Cabinet Horizon,PNR-02,Vert,1,Non
+SIN-2025-00600,2025-03-20,2025-03-20,30,Femme,6,Citadine,Nissan,BRAZZAVILLE,1620000,0,1,Tous risques,Collision,0,Jeudi,Orage,Non,Non,Massengo,Expert Congo,BZV-01,Jaune,7,Non
+SIN-2025-00452,2025-09-07,2025-09-09,26,Homme,6,SUV,Kia,Nkayi,350000000,2,7,Tiers,Collision,16,Dimanche,Soleil,Non,Oui,Mabiala,Cabinet Horizon,PNR-02,Rouge,47,Oui
+SIN-2026-00039,2025-05-26,2025-05-28,55,Femme,35,Citadine,Hyundai,Ouesso,570000,2,0,Tiers,Collision,8,Lundi,Orage,Non,Oui,Mabiala,Cabinet Atlas,PNR-01,Vert,1,Non
+SIN-2025-00248,2026-02-16,2026-02-19,18,Homme,0,Utilitaire,Ford,Pointe-Noire,1615000,3,75,Intermédiaire,Sortie de route,13,Lundi,Soleil,Non,Non,Mabiala,Cabinet Atlas,PNR-02,Bleu,2,Non
+SIN-2026-00033,2026-04-03,2026-04-05,18,Femme,0,Berline,Mitsubishi,Brazzaville,3205000,2,0,Tiers,Collision,8,Vendredi,Pluie,Non,Non,Okemba,Mavoungou & Associés,PNR-02,Blanc,9,Non
+SIN-2026-00193,2026-05-16,2026-05-30,30,Homme,14,SUV,Mercedes,Dolisie,5365000,14,0,Tiers,Vol,20,Samedi,Soleil,Oui,Oui,Mabiala,Cabinet Horizon,PNR-01,Rouge,8,Non
+SIN-2026-00151,2025-07-11,2025-08-14,34,Femme,16,Berline,Suzuki,Brazzaville,1145000,34,0,Intermédiaire,Collision,2,Vendredi,Orage,Oui,Non,Kouka,Cabinet Horizon,NKY-01,Bleu,63,Non
+SIN-2025-00586,2026-01-23,2026-01-25,24,Homme,,SUV,Nissan,Brazzaville,4030000,2,1,Tiers,Vol,5,Vendredi,Nuit claire,Oui,Oui,Ngoma,Expertise Centrale,PNR-01,Jaune,1,Non
+SIN-2026-00025,2026-05-31,2026-06-02,26,Homme,0,Citadine,Ford,Brazzaville,2540000,2,3,Tiers,Vol,18,Dimanche,Pluie,Oui,Oui,Kouka,Cabinet Horizon,PNR-02,Bleu,1,Non
+SIN-2026-00233,2025-08-22,2025-08-23,63,Homme,33,Citadine,Kia,Pointe-Noire,540000,1,0,Tous risques,Collision,19,Vendredi,Soleil,Non,Non,Okemba,Mavoungou & Associés,PNR-01,Rouge,8,Non
+SIN-2026-00249,2026-02-23,2026-02-23,60,Femme,42,Camion,Nissan,Pointe-Noire,5805000,0,0,Intermédiaire,Vol,1,Lundi,Soleil,Non,Oui,Massengo,Expertise Centrale,PNR-02,Rouge,24,Non
+SIN-2025-00266,2026-05-07,2026-05-07,44,Homme,18,SUV,Suzuki,Pointe-Noire,1885000,0,0,Tous risques,Sortie de route,18,Jeudi,Brouillard,Non,Oui,Okemba,Mavoungou & Associés,BZV-02,Bleu,1,Non
+SIN-2025-00444,2025-02-21,2025-02-21,33,Femme,14,Moto,Nissan,Brazzaville,880000,0,0,Tous risques,Sortie de route,3,Vendredi,Orage,Oui,Non,Mouandza,Cabinet Horizon,DOL-01,Rouge,3,Non
+SIN-2025-00464,2025-01-07,2025-01-16,61,Femme,37,BERLINE,Nissan,Pointe-Noire,1735000,9,1,Tiers,Sortie de route,10,Mardi,Soleil,Oui,Oui,Mabiala,Expertise Centrale,DOL-01,Blanc,10,Oui
+SIN-2026-00291,2025-03-25,2025-04-10,18,Femme,0,SUV,Suzuki,Pointe-Noire,2345000,16,0,Tiers,Vol,7,Mardi,Pluie,Oui,Oui,Bouiti,Cabinet Horizon,NKY-01,Blanc,11,Non
+SIN-2026-00493,2025-08-05,2025-08-06,37,Femme,0,Camion,Mitsubishi,Dolisie,3500000,1,3,Tous risques,Collision,0,Mardi,Brouillard,Oui,Non,Bouiti,Mavoungou & Associés,BZV-02,Blanc,30,Oui
+SIN-2026-00535,2025-06-01,2025-06-03,60,Femme,43,Utilitaire,Suzuki,Brazzaville,2600000,2,0,Intermédiaire,Incendie,18,Dimanche,Soleil,Non,Oui,Mabiala,Cabinet Atlas,DOL-01,Vert,2,Non
+SIN-2026-00041,2025-10-25,2025-10-30,27,Femme,9,Berline,Ford,Oyo,1180000,5,1,Intermédiaire,Dégât naturel,18,Samedi,Pluie,Non,,Nsona,Cabinet Horizon,PNR-02,Blanc,10,Non
+SIN-2025-00290,2025-01-09,2025-01-11,35,Homme,4,Utilitaire,Peugeot,Brazzaville,1870000,2,0,Tiers,Sortie de route,1,Jeudi,Soleil,Non,Oui,Kouka,Expertise Centrale,BZV-01,Rouge,19,Non
+SIN-2026-00109,2025-03-03,2025-03-03,40,Femme,7,4x4,Ford,Brazzaville,3350000,0,0,Intermédiaire,Collision,14,Lundi,Soleil,Non,Non,Mouandza,Expertise Centrale,BZV-02,Vert,1,Non
+SIN-2026-00455,2025-03-14,2025-03-24,19,Homme,0,SUV,Hyundai,Pointe-Noire,2205000,10,2,Intermédiaire,Vol,20,Vendredi,Pluie,Non,Oui,Bouiti,Expertise Centrale,PNR-01,Jaune,33,Non
+SIN-2025-00054,2026-05-11,2026-05-14,58,Homme,28,Motocyclette,Suzuki,Nkayi,435000,3,3,Intermédiaire,Collision,1,Lundi,Pluie,Oui,Oui,Bouiti,Expertise Centrale,DOL-01,Jaune,19,Non
+SIN-2025-00296,2025-10-24,2025-10-24,58,Femme,32,SUV,Hyundai,PNR,2900000,0,1,Tiers,Incendie,0,Vendredi,Orage,Oui,Oui,Mouandza,Expert Congo,PNR-01,Bleu,8,Non
+SIN-2025-00144,2025-06-19,2025-06-22,41,Homme,25,Moto,Hyundai,Oyo,1075000,3,0,Tiers,Vol,0,Jeudi,Pluie,Oui,Oui,Okemba,Mavoungou & Associés,BZV-02,Jaune,25,Non
+SIN-2026-00319,2026-05-24,2026-06-05,18,Femme,0,4x4,Mercedes,Brazzaville,400000,12,0,Tiers,Bris de glace,21,Dimanche,Soleil,Non,Oui,Nsona,Expert Congo,PNR-02,Vert,1,Non
+SIN-2026-00191,2025-12-23,2025-12-26,43,Femme,27,Citadine,Nissan,Brazzaville,1490000,3,0,Intermédiaire,Incendie,16,Mardi,Soleil,Non,Oui,,Expert Congo,BZV-02,Blanc,1,Non
+SIN-2026-00293,2026-01-13,2026-01-23,33,Homme,3,Berline,Kia,Pointe-Noire,3165000,10,0,Tous risques,Vol,4,Mardi,Nuit claire,Non,Non,Okemba,Mavoungou & Associés,BZV-02,Rouge,37,Oui
+SIN-2026-00217,2025-11-20,2025-11-23,43,Femme,27,Utilitaire,Mercedes,Pointe-Noire,600000,3,1,Intermédiaire,Vandalisme,14,Jeudi,Nuit claire,Non,Non,Mouandza,Expertise Centrale,PNR-02,Jaune,12,Oui
+SIN-2026-00551,2026-04-07,2026-04-16,38,Femme,16,Utilitaire,Renault,Brazzaville,2285000,9,2,Tous risques,Collision,0,Mardi,Nuit claire,Non,Non,Okemba,Cabinet Atlas,BZV-02,Vert,34,Oui
+SIN-2025-00076,2025-10-09,2025-10-10,62,Femme,46,Moto,Mercedes,Pte-Noire,1125000,1,0,Tous risques,Collision,11,Jeudi,Pluie,Oui,Oui,Ngoma,Expert Congo,BZV-01,Bleu,1,Non
+SIN-2025-00388,2025-02-12,2025-02-13,29,Homme,2,Utilitaire,Mitsubishi,Pointe-Noire,3015000,1,0,Tous risques,Collision,9,Mercredi,Nuit claire,Oui,Non,Bouiti,Expertise Centrale,NKY-01,Jaune,4,Non
+SIN-2025-00576,2025-08-10,2025-08-20,56,Homme,39,Berline,Hyundai,NKAYI,985000,10,2,Tous risques,Collision,8,Dimanche,Pluie,Oui,Oui,Ngoma,Expertise Centrale,BZV-01,Jaune,7,Non
+SIN-2025-00256,2025-04-04,2025-04-08,55,Homme,38,SUV,Hyundai,Brazzaville,2060000,4,0,Tiers,Collision,22,Vendredi,Soleil,Oui,Non,,Expertise Centrale,NKY-01,Vert,1,Non
+SIN-2025-00222,2025-04-01,2025-04-03,38,Homme,15,Citadine,Mercedes,Pointe-Noire,2000000,2,1,Intermédiaire,Vol,22,Mardi,Nuit claire,Oui,Oui,Ngoma,Mavoungou & Associés,PNR-01,Jaune,10,Non
+SIN-2026-00189,2026-06-17,2026-06-19,30,Homme,7,SUV,Ford,Brazzaville,1295000,2,0,Intermédiaire,Collision,16,Mercredi,Nuit claire,Oui,Oui,Nsona,Cabinet Horizon,PNR-01,Rouge,10,Non
+SIN-2025-00234,2025-04-16,2025-04-22,35,Femme,9,Moto,Suzuki,PNR,680000,6,0,Tous risques,Sortie de route,5,Mercredi,Soleil,Oui,Non,Ngoma,Expert Congo,PNR-01,Blanc,1,Non
+SIN-2025-00258,2025-05-30,2025-06-01,20,Femme,0,Citadine,Renault,Brazzaville,95000,2,0,Tous risques,Bris de glace,16,Vendredi,Soleil,Non,Non,Kouka,Cabinet Horizon,BZV-01,Blanc,6,Non
+SIN-2026-00497,2026-01-18,2026-01-27,43,Femme,22,Utilitaire,Mitsubishi,Brazzaville,2110000,9,2,Intermédiaire,Collision,7,Dimanche,Orage,Non,Non,Kouka,Expertise Centrale,BZV-01,Jaune,4,Oui
+SIN-2026-00461,2026-05-24,2026-05-30,41,Femme,20,Berline,Toyota,DOLISIE,6420000,6,0,Tiers,Sortie de route,17,Dimanche,Nuit claire,Non,Non,Kouka,Mavoungou & Associés,DOL-01,Vert,15,Non
+SIN-2025-00206,2025-12-27,2025-12-29,28,Homme,0,SUV,Renault,Pointe-Noire,4080000,2,1,Tiers,Vol,12,Samedi,Soleil,Non,Oui,Massengo,Cabinet Atlas,PNR-02,Blanc,9,Non
+SIN-2026-00597,2025-03-01,2025-03-04,41,Femme,25,Citadine,Mitsubishi,Pointe-Noire,825000,3,0,Intermédiaire,Incendie,9,Samedi,Soleil,Oui,Oui,Massengo,Cabinet Atlas,NKY-01,Vert,1,Non
+SIN-2026-00035,2025-05-31,2025-06-04,40,Femme,22,4x4,Mitsubishi,Pointe-Noire,3140000,4,0,Tous risques,Sortie de route,16,Samedi,Pluie,Oui,Oui,Okemba,Expert Congo,PNR-01,Bleu,13,Non
+SIN-2025-00154,2026-01-17,2026-01-26,46,Femme,26,Moto,Peugeot,Brazzaville,1020000,9,0,Tiers,Sortie de route,8,Samedi,Pluie,Oui,Non,Nsona,Expert Congo,NKY-01,Rouge,11,Non
+SIN-2026-00289,2025-09-18,2025-09-21,46,Femme,30,Moto,Peugeot,Pointe-Noire,620000,3,3,Tiers,Collision,7,Jeudi,Nuit claire,Oui,Oui,Mouandza,Cabinet Atlas,NKY-01,Jaune,11,Non
+SIN-2025-00118,2025-07-14,2025-07-18,36,Femme,9,Utilitaire,Suzuki,Pointe-Noire,1095000,4,0,Tiers,Vandalisme,11,Lundi,Pluie,Oui,Oui,Bouiti,Cabinet Atlas,BZV-01,Bleu,1,Non
+SIN-2026-00287,2025-03-14,2025-03-16,35,Femme,19,Berline,Peugeot,Brazzaville,445000,2,0,Tiers,Vandalisme,11,Vendredi,Pluie,Oui,Oui,,Cabinet Horizon,BZV-01,Rouge,4,Non
+SIN-2026-00529,2025-07-02,2025-07-03,37,Femme,8,SUV,Peugeot,Nkayi,170000,1,1,Tiers,Bris de glace,0,Mercredi,Soleil,Oui,Non,Mouandza,Cabinet Atlas,BZV-02,Rouge,1,Non
+SIN-2025-00324,2026-03-30,2026-03-31,40,Femme,15,Citadine,Suzuki,Pointe-Noire,630000,1,1,Tiers,Collision,13,Lundi,Pluie,Oui,Non,Mouandza,Expert Congo,BZV-02,Vert,13,Non
+SIN-2025-00148,2025-05-12,2025-05-13,26,Femme,,Berline,Renault,Nkayi,845000,1,0,Tous risques,Vandalisme,12,Lundi,Nuit claire,Oui,Oui,Mabiala,Cabinet Atlas,PNR-02,Rouge,21,Non
+SIN-2026-00383,2025-05-28,2025-05-28,42,Homme,17,Berline,Mitsubishi,Pointe-Noire,1470000,0,1,Tiers,Incendie,7,Mercredi,Orage,Non,,Okemba,Expert Congo,NKY-01,Rouge,1,Non
+SIN-2025-00568,2026-05-04,2026-05-08,55,Homme,21,Utilitaire,Toyota,Nkayi,2800000,4,0,Tiers,Collision,14,Lundi,Orage,Oui,Non,Mouandza,Cabinet Horizon,BZV-02,Vert,3,Non
+SIN-2026-00513,2025-05-05,2025-05-08,27,Homme,0,Camion,Mitsubishi,BRAZZAVILLE,2300000,3,0,Tiers,Collision,13,Lundi,Orage,Non,Non,Kouka,Cabinet Atlas,BZV-02,Blanc,1,Oui
+SIN-2026-00481,2025-01-04,2025-01-10,39,Femme,13,Berline,Renault,Brazzaville,1255000,6,0,Tous risques,Collision,9,Samedi,Nuit claire,Non,Oui,Okemba,Cabinet Atlas,PNR-02,Vert,25,Non
+SIN-2026-00223,2025-12-19,2025-12-21,51,Femme,35,4x4,Peugeot,Dolisie,1680000,2,1,Tous risques,Vandalisme,23,Vendredi,,Non,Oui,Nsona,Cabinet Atlas,BZV-01,Rouge,1,Non
+SIN-2026-00605,2026-05-30,2026-05-30,18,Homme,0,Citadine,Kia,Brazzaville,445000,0,1,Tiers,Collision,14,Samedi,Pluie,Oui,Non,Kouka,Mavoungou & Associés,BZV-01,Blanc,13,Non
+SIN-2025-00146,2025-07-20,2025-07-22,37,Femme,21,Camion,Nissan,Pointe-Noire,2630000,2,0,Intermédiaire,Collision,16,Dimanche,Brouillard,Non,Oui,Bouiti,Expert Congo,BZV-02,Rouge,9,Non
+SIN-2026-00379,2025-05-17,2025-05-17,,Femme,45,Camion,Mitsubishi,Pointe Noire,1745000,0,0,Tous risques,Dégât naturel,1,Samedi,Orage,Non,Non,Mabiala,Expertise Centrale,PNR-02,Blanc,18,Non
+SIN-2026-00325,2025-06-09,2025-06-12,44,Femme,12,Citadine,Renault,Pointe-Noire,460000,3,0,Tous risques,Collision,23,Lundi,Soleil,Non,Oui,Bouiti,Expert Congo,PNR-01,Vert,6,Non
+SIN-2026-00111,2026-06-15,2026-06-18,52,Femme,30,Utilitaire,Suzuki,Brazzaville,,3,3,Tous risques,Collision,15,Lundi,Nuit claire,Oui,Oui,Nsona,Expertise Centrale,NKY-01,Blanc,10,Non
+SIN-2025-00328,2025-08-01,2025-08-15,50,Femme,26,Utilitaire,Mitsubishi,Pointe-Noire,3065000,14,3,Tous risques,Vol,3,Vendredi,Soleil,Non,Oui,Mouandza,Mavoungou & Associés,BZV-02,Rouge,57,Non
+SIN-2025-00382,2026-05-29,2026-05-31,40,Homme,0,SUV,Mercedes,Brazzaville,1250000,2,1,Intermédiaire,Collision,20,Vendredi,Soleil,Oui,Oui,Nsona,Expert Congo,DOL-01,Vert,5,Non
+SIN-2026-00599,2025-02-18,2025-02-20,36,Femme,8,Berline,Nissan,Brazzaville,995000,2,0,Tiers,Collision,23,Mardi,Soleil,Oui,Oui,Mouandza,Cabinet Atlas,BZV-01,Blanc,1,Non
+SIN-2025-00354,2026-05-20,2026-05-21,52,Femme,36,SUV,Hyundai,Brazzaville,2160000,1,0,Tous risques,Sortie de route,20,Mercredi,Nuit claire,Non,Non,Bouiti,Mavoungou & Associés,PNR-01,Rouge,9,Non
+SIN-2026-00555,2025-09-15,2025-09-29,43,Homme,24,Berline,Hyundai,Pointe-Noire,1835000,14,0,Tous risques,Sortie de route,18,Lundi,Soleil,Oui,Non,Ngoma,Expert Congo,PNR-02,Rouge,15,Non
+SIN-2025-00254,2026-05-07,2026-05-07,54,Homme,27,4x4,Renault,Dolisie,2260000,0,4,Tous risques,Dégât naturel,23,Jeudi,Nuit claire,Non,Oui,Ngoma,Mavoungou & Associés,PNR-01,Vert,15,Non
+SIN-2025-00312,2026-04-16,2026-04-18,38,Homme,19,Tout-terrain,Kia,Dolissie,1115000,2,1,Tiers,Sortie de route,3,Jeudi,Soleil,Non,Oui,Nsona,Cabinet Atlas,PNR-02,Bleu,9,Non
+SIN-2025-00352,2025-05-01,2025-05-03,18,Femme,2,Citadine,Ford,Brazzaville,510000,2,1,Tiers,Collision,6,Jeudi,Soleil,Oui,Non,Massengo,Expertise Centrale,PNR-01,Bleu,14,Non
+SIN-2025-00186,2025-04-27,2025-04-28,30,Femme,11,Utilitaire,Mercedes,Brazzaville,1130000,1,0,Intermédiaire,Dégât naturel,3,Dimanche,Soleil,Non,Non,Ngoma,Cabinet Horizon,BZV-01,Vert,3,Non
+SIN-2026-00065,2026-02-21,2026-03-05,36,Homme,19,Citadine,Renault,,450000,12,0,Tous risques,Collision,22,Samedi,Pluie,Non,Non,Mabiala,Cabinet Atlas,BZV-01,Blanc,4,Non
+SIN-2026-00203,2025-08-10,2025-08-11,28,Femme,2,Utilitaire,Mercedes,Brazzaville,1185000,1,0,Tous risques,Collision,7,Dimanche,Pluie,Oui,Non,Mouandza,Expertise Centrale,BZV-01,Bleu,1,Non
+SIN-2025-00126,2025-05-21,2025-05-22,34,Homme,14,Berline,Nissan,Nkayi,530000,1,0,Tiers,Vandalisme,20,Mercredi,Soleil,Oui,Oui,Kouka,Cabinet Atlas,DOL-01,Blanc,16,Non
+SIN-2026-00121,2025-04-20,2025-04-21,30,Homme,14,Citadine,Hyundai,Pointe-Noire,1380000,1,2,Tiers,Dégât naturel,14,Dimanche,Soleil,Oui,Oui,Nsona,Mavoungou & Associés,PNR-01,Blanc,21,Oui
+SIN-2026-00091,2025-04-23,2025-04-24,35,Homme,10,Moto,Ford,Nkayi,300000,1,2,Intermédiaire,Collision,8,Mercredi,Soleil,Oui,Oui,Kouka,Mavoungou & Associés,DOL-01,Blanc,1,Non
+SIN-2025-00384,2026-02-05,2026-02-15,150,Femme,18,Citadine,Ford,Pointe-Noire,1040000,10,1,Tous risques,Collision,6,Jeudi,Soleil,Oui,Non,Bouiti,Expertise Centrale,PNR-02,Rouge,18,Non
+SIN-2025-00336,2026-02-16,2026-02-20,27,Homme,10,CITADINE,Toyota,Brazzaville,150000,4,1,Intermédiaire,Bris de glace,4,Lundi,Soleil,Oui,Non,Ngoma,Expertise Centrale,DOL-01,Vert,13,Oui
+SIN-2025-00376,2025-03-15,2025-03-27,50,Femme,34,Camion,Hyundai,Pointe-Noire,2940000,12,0,Intermédiaire,Collision,16,Samedi,Soleil,Oui,Oui,Massengo,Expertise Centrale,DOL-01,Jaune,11,Non
+SIN-2025-00448,2026-04-25,2026-04-25,49,Homme,23,Berline,Nissan,Dolisie,1140000,0,0,Tous risques,Collision,1,Samedi,Pluie,Non,Oui,Mouandza,Expert Congo,DOL-01,Blanc,22,Non
+SIN-2026-00213,2025-09-22,2025-10-01,43,Homme,27,citadine,Suzuki,Nkayi,3165000,9,25,Tous risques,Incendie,10,Lundi,Soleil,Non,Oui,Mabiala,Expertise Centrale,PNR-02,Jaune,23,Non
+SIN-2025-00476,2025-02-05,2025-02-05,39,Homme,15,SUV,Peugeot,Pointe-Noire,1895000,0,1,Tiers,Vol,7,Mercredi,Pluie,Non,Oui,Mouandza,Mavoungou & Associés,BZV-01,Jaune,4,Non
+SIN-2025-00538,2025-12-28,2025-12-28,55,Homme,36,Berline,Suzuki,Brazzaville,1195000,0,0,Tous risques,Collision,7,Dimanche,Soleil,Non,Non,Kouka,Expertise Centrale,BZV-01,Bleu,1,Non
+SIN-2026-00057,2025-10-04,2025-10-05,32,Femme,13,SUV,Hyundai,Nkayi,1410000,1,3,Intermédiaire,Incendie,23,Samedi,Soleil,Oui,Non,Mouandza,Expert Congo,NKY-01,Vert,9,Oui
+SIN-2025-00178,2025-05-08,2025-05-19,34,Femme,18,Moto,Kia,Pointe-Noire,465000,11,0,Intermédiaire,Collision,3,Jeudi,Orage,Non,Oui,Bouiti,Mavoungou & Associés,PNR-02,Jaune,30,Non
+SIN-2026-00053,2025-10-18,2025-10-24,39,Femme,8,SUV,Renault,Dolisie,2110000,6,1,Tiers,Vol,7,Samedi,Soleil,Oui,Oui,Bouiti,Mavoungou & Associés,PNR-02,Vert,12,Non
+SIN-2026-00507,2025-06-16,2025-06-17,33,Homme,14,Berline,Nissan,Brazzaville,1490000,1,2,Intermédiaire,Collision,21,Lundi,Pluie,Non,Non,Okemba,Cabinet Horizon,BZV-01,Jaune,4,Non
+SIN-2025-00406,2025-02-02,2025-02-04,29,Femme,13,Citadine,Ford,Pointe-Noire,1115000,2,0,Intermédiaire,Collision,4,Dimanche,Soleil,Oui,Non,Mouandza,Expert Congo,BZV-01,Vert,17,Oui
+SIN-2025-00332,2025-03-25,2025-03-30,57,Femme,61,Citadine,Mercedes,,510000,5,0,Tiers,Collision,17,Mardi,Soleil,Oui,Oui,Mouandza,Mavoungou & Associés,BZV-02,Rouge,2,Non
+SIN-2025-00108,2026-03-08,2026-03-13,42,Homme,19,SUV,Kia,Brazzaville,1725000,5,1,Intermédiaire,Dégât naturel,14,Dimanche,Soleil,Non,Oui,Mouandza,Mavoungou & Associés,DOL-01,Blanc,5,Non
+SIN-2025-00276,2025-07-23,2025-08-16,29,Homme,13,4x4,Ford,Nkayi,2285000,24,0,Tiers,Collision,21,Mercredi,Nuit claire,Non,Non,Kouka,Cabinet Atlas,BZV-02,Vert,13,Non
+SIN-2025-00064,2026-02-21,2026-03-09,41,Femme,25,Utilitaire,Nissan,Oyo,180000000,16,0,Tiers,Incendie,13,Samedi,Pluie,Oui,Oui,Okemba,Cabinet Atlas,NKY-01,Jaune,7,Non
+SIN-2025-00042,2025-05-06,2025-05-14,45,Femme,29,Moto,Toyota,Pointe-Noire,290000,8,0,Tiers,Collision,14,Mardi,Soleil,Oui,Non,Mouandza,Cabinet Atlas,BZV-01,Jaune,1,Non
+SIN-2026-00329,2025-10-10,2025-10-14,53,Femme,20,Berline,Nissan,Pointe-Noire,2000000,4,1,Tiers,Collision,2,Vendredi,Nuit claire,Non,Non,Nsona,Mavoungou & Associés,BZV-02,Bleu,5,Non
+SIN-2026-00187,2025-01-14,2025-01-15,28,Homme,12,Berline,Kia,Brazzaville,1150000,1,1,Tous risques,Collision,7,Mardi,Soleil,Oui,Oui,Massengo,Cabinet Atlas,PNR-02,Rouge,4,Non
+SIN-2025-00614,2025-12-28,2026-01-03,55,Homme,29,Moto,Suzuki,BRAZZAVILLE,605000,6,1,Tiers,Sortie de route,10,Dimanche,Soleil,Non,Non,Nsona,Cabinet Atlas,PNR-02,Bleu,2,Non
+SIN-2026-00531,2025-09-13,2025-09-14,41,Homme,1,Berline,Suzuki,Nkayi,1180000,1,0,Tiers,Collision,1,Samedi,Brouillard,Non,Oui,Ngoma,Expert Congo,DOL-01,Blanc,6,Non
+SIN-2025-00436,2025-09-20,2025-09-23,,Homme,0,SUV,Ford,Brazzaville,1135000,3,1,Tous risques,Collision,10,Samedi,Soleil,Non,Non,Nsona,Expertise Centrale,BZV-01,Bleu,11,Non
+SIN-2026-00147,2025-04-09,2025-04-14,22,Femme,6,Berline,Mitsubishi,Pointe-Noire,1570000,5,0,Tous risques,Collision,13,Mercredi,Soleil,Oui,Non,Okemba,Expertise Centrale,PNR-02,Blanc,17,Non
+SIN-2025-00194,2025-08-10,2025-08-10,43,Homme,21,Moto,Suzuki,,375000,0,0,Intermédiaire,Collision,5,Dimanche,Soleil,Oui,Oui,Bouiti,Cabinet Horizon,PNR-02,Blanc,1,Non
+SIN-2026-00533,2025-11-15,2025-11-15,33,Homme,11,SUV,Kia,Oyo,1275000,0,0,Tiers,Dégât naturel,20,Samedi,Nuit claire,Non,Non,Mouandza,Cabinet Atlas,DOL-01,Jaune,1,Non
+SIN-2026-00253,2026-03-06,2026-03-16,36,Femme,11,Moto,Toyota,Oyo,205000,10,2,Tous risques,Vandalisme,15,Vendredi,Pluie,Oui,Non,Okemba,Mavoungou & Associés,BZV-02,Blanc,56,Non
+SIN-2025-00596,2025-04-15,2025-04-15,69,Femme,35,SUV,Ford,Brazzaville,720000,0,0,Tous risques,Vandalisme,19,Mardi,Soleil,Non,Non,,Cabinet Atlas,BZV-01,Rouge,14,Non
+SIN-2026-00349,2026-06-02,2026-06-06,25,Homme,3,Utilitaire,Ford,Brazzaville,1380000,4,1,Intermédiaire,Sortie de route,12,Mardi,Soleil,Non,Oui,Mouandza,Mavoungou & Associés,PNR-01,Jaune,4,Non
+SIN-2025-00130,2025-03-02,2025-03-09,58,Homme,34,SUV,Renault,Brazzaville,,7,0,Tiers,Vol,6,Dimanche,Nuit claire,Non,Oui,Mabiala,Cabinet Atlas,PNR-02,Rouge,1,Non
+SIN-2025-00378,2025-12-09,2025-12-11,39,Femme,23,Utilitaire,Kia,Pointe-Noire,1610000,2,1,Tiers,Collision,13,Mardi,Soleil,Non,Oui,Nsona,Cabinet Atlas,BZV-01,Bleu,8,Non
+SIN-2026-00107,2026-05-23,2026-05-27,36,Femme,7,Citadine,Hyundai,Pointe-Noire,415000,4,0,Tous risques,Collision,11,Samedi,Orage,Non,Non,Okemba,Mavoungou & Associés,DOL-01,Rouge,1,Non
+SIN-2025-00394,2025-12-12,2025-12-25,52,Homme,29,Berline,Peugeot,Pointe-Noire,1120000,13,0,Intermédiaire,Dégât naturel,0,Vendredi,Soleil,Non,Oui,Bouiti,Expert Congo,BZV-02,Rouge,30,Oui
+SIN-2026-00185,2025-12-17,2025-12-22,46,Femme,16,Moto,Ford,,570000,5,0,Intermédiaire,Vol,0,Mercredi,Soleil,Oui,Oui,Nsona,Expert Congo,DOL-01,Blanc,1,Non
+SIN-2025-00222,2025-04-01,2025-04-03,38,Homme,15,Citadine,Mercedes,Pointe-Noire,2000000,2,1,Intermédiaire,Vol,22,Mardi,Nuit claire,Oui,Oui,Ngoma,Mavoungou & Associés,PNR-01,Jaune,10,Non
+SIN-2026-00423,2025-06-23,2025-07-05,39,Femme,23,citadine,Mercedes,Pointe-Noire,850000,12,0,Tous risques,Collision,17,Lundi,Pluie,Non,Non,Massengo,Expert Congo,DOL-01,Bleu,5,Non
+SIN-2025-00526,2025-04-24,2025-05-01,23,Homme,0,Berline,Hyundai,Brazzaville,795000,7,2,Tiers,Collision,2,Jeudi,Brouillard,Non,Non,Nsona,Mavoungou & Associés,NKY-01,Jaune,18,Non
+SIN-2026-00419,2025-08-22,2025-08-29,18,Homme,2,SUV,Mitsubishi,Pointe-Noire,3825000,7,2,Tiers,Vol,21,Vendredi,Soleil,Oui,Oui,Nsona,Expertise Centrale,PNR-02,Rouge,1,Non
+SIN-2025-00342,2026-03-01,2026-03-01,33,Femme,8,Moto,Toyota,Dolisie,820000,365,1,Tiers,Sortie de route,3,Dimanche,Soleil,Oui,Oui,Nsona,Expertise Centrale,PNR-02,Rouge,11,Non
+SIN-2025-00524,2025-04-24,2025-04-26,35,Homme,19,4x4,Nissan,Dolisie,3845000,2,2,Tiers,Collision,18,Jeudi,Nuit claire,Non,Oui,Okemba,Cabinet Atlas,NKY-01,Bleu,25,Non
+SIN-2026-00515,2025-02-05,2025-02-10,44,Homme,28,SUV,Peugeot,Brazzaville,230000,5,1,Tiers,Bris de glace,10,Mercredi,Orage,Non,Non,Okemba,Expertise Centrale,PNR-01,Jaune,17,Non
+SIN-2025-00050,2026-06-21,2026-06-23,45,Homme,22,Berline,Mitsubishi,Oyo,1395000,2,0,Tiers,Collision,11,Dimanche,Soleil,Oui,Oui,Kouka,Cabinet Atlas,PNR-01,Rouge,2,Non
+SIN-2025-00028,2025-01-10,2025-01-14,39,Femme,14,Berline,Ford,Pointe-Noire,2525000,4,0,Tiers,Vol,0,Vendredi,Pluie,Non,Oui,Ngoma,Mavoungou & Associés,BZV-01,Rouge,21,Non
+SIN-2026-00071,2025-03-11,2025-03-17,39,Femme,18,Berline,Nissan,Brazzaville,1040000,6,1,Tiers,Collision,17,Mardi,Soleil,Non,Non,Okemba,Cabinet Atlas,BZV-02,Jaune,15,Non
+SIN-2025-00488,2025-08-18,2025-08-21,51,Homme,35,Berline,Toyota,Nkayi,1130000,3,3,Tiers,Collision,9,Lundi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,BZV-01,Jaune,1,Non
+SIN-2025-00592,2025-08-04,2025-08-04,57,Homme,35,Citadine,Kia,Brazzaville,875000,0,1,Intermédiaire,Sortie de route,12,Lundi,Orage,Non,Non,Massengo,Cabinet Horizon,PNR-02,Rouge,1,Non
+SIN-2025-00270,2025-09-07,2025-10-02,42,Homme,18,Berline,Hyundai,Pointe-Noire,200000,25,0,Tiers,Bris de glace,10,Dimanche,Pluie,Non,Non,Ngoma,Cabinet Atlas,DOL-01,Bleu,53,Non
+SIN-2025-00514,2026-04-14,2026-04-25,22,Homme,4,SUV,Suzuki,Brazzaville,5080000,11,2,Tiers,Vol,11,Mardi,Orage,Oui,Oui,Bouiti,Cabinet Horizon,BZV-01,Rouge,64,Oui
+SIN-2026-00117,2025-04-28,2025-05-03,53,Homme,12,Citadine,Suzuki,BRAZZAVILLE,1285000,5,0,Tous risques,Vol,23,Lundi,Orage,Oui,Oui,Massengo,Cabinet Horizon,DOL-01,Blanc,2,Non
+SIN-2026-00089,2025-01-07,2025-01-09,37,Femme,18,Utilitaire,Mitsubishi,Brazzaville,930000,2,1,Tous risques,Collision,20,Mardi,Soleil,Oui,Non,Mabiala,Cabinet Horizon,DOL-01,Jaune,10,Non
+SIN-2026-00421,2026-03-24,2026-03-24,32,Homme,12,SUV,Toyota,Pointe-Noire,3615000,0,0,Intermédiaire,Vol,20,Mardi,Soleil,Oui,Oui,Mouandza,Mavoungou & Associés,DOL-01,Jaune,1,Non
+SIN-2026-00447,2025-08-31,2025-09-06,18,Homme,0,SUV,Mercedes,Dolisie,2235000,6,2,Tiers,Sortie de route,3,Dimanche,Soleil,Non,Oui,Nsona,Expertise Centrale,BZV-02,Jaune,36,Non
+SIN-2026-00137,2025-01-23,2025-01-29,45,Femme,28,S.U.V,Mercedes,Dolisie,1515000,6,0,Tiers,Collision,4,Jeudi,Soleil,Oui,Oui,Ngoma,Cabinet Atlas,PNR-01,Rouge,1,Non
+SIN-2025-00180,2026-02-25,2026-03-04,46,Femme,25,Camion,Hyundai,Pointe-Noire,1990000,7,0,Intermédiaire,Collision,15,Mercredi,Pluie,Non,Non,Nsona,Cabinet Atlas,DOL-01,Rouge,22,Non
+SIN-2025-00224,2026-04-23,2026-04-25,39,Homme,11,Berline,Suzuki,Pointe-Noire,1255000,2,0,Tiers,Collision,3,Jeudi,Orage,Non,Oui,Mabiala,Expert Congo,NKY-01,Bleu,14,Non
+SIN-2026-00205,2026-04-26,2026-04-26,28,Homme,11,SUV,Peugeot,Pointe-Noire,3380000,0,0,Tiers,Sortie de route,12,Dimanche,Pluie,Oui,Non,Ngoma,Expertise Centrale,DOL-01,Blanc,12,Non
+SIN-2026-00027,2026-04-11,2026-04-11,41,Homme,6,SUV,Kia,Brazzaville,75000,0,0,Tous risques,Bris de glace,0,Samedi,Soleil,Non,Non,Okemba,Expertise Centrale,PNR-01,Blanc,3,Non
+SIN-2025-00134,2025-05-15,2025-05-19,59,Homme,40,Utilitaire,Ford,Ouesso,650000,4,1,Tiers,Vandalisme,16,Jeudi,Soleil,Oui,Non,Ngoma,Expertise Centrale,BZV-01,Blanc,3,Non
+SIN-2025-00202,2025-11-21,2025-12-04,27,Homme,4,Camion,Mitsubishi,,3975000,13,0,Tous risques,Sortie de route,21,Vendredi,Pluie,Oui,Oui,Nsona,Cabinet Horizon,BZV-01,Vert,1,Non
+SIN-2026-00479,2026-05-04,2026-05-05,40,Homme,24,Camion,Mitsubishi,Dolisie,1145000,1,0,Tous risques,Vandalisme,19,Lundi,Pluie,Non,Oui,Mabiala,Expertise Centrale,NKY-01,Blanc,11,Non
+SIN-2026-00255,2025-07-07,2025-07-15,35,Femme,6,4x4,Hyundai,Pointe-Noire,4935000,8,0,Intermédiaire,Collision,11,Lundi,Nuit claire,Oui,Non,Mouandza,Expertise Centrale,PNR-01,Rouge,1,Non
+SIN-2026-00269,2026-02-05,2026-02-05,54,Femme,35,4x4,Suzuki,Pointe-Noire,850000,0,0,Tous risques,Vandalisme,16,Jeudi,Pluie,Oui,Non,Bouiti,Cabinet Horizon,BZV-02,Vert,1,Non
+SIN-2025-00012,2025-02-05,2025-02-08,37,Homme,17,4 X 4,Toyota,Brazzaville,1455000,3,0,Tous risques,Vandalisme,4,Mercredi,Pluie,Non,Non,Mouandza,Expert Congo,NKY-01,Jaune,10,Non
+SIN-2025-00288,2025-04-30,2025-04-30,24,Homme,4,SUV,Peugeot,Pointe-Noire,2685000,0,0,Tous risques,Vol,3,Mercredi,Pluie,Oui,Oui,Bouiti,Expert Congo,BZV-02,Vert,11,Non
+SIN-2025-00520,2025-07-27,2025-07-27,25,Homme,4,Citadine,Peugeot,Oyo,1100000,0,1,Tiers,Incendie,10,Dimanche,Soleil,Oui,Oui,Mouandza,Cabinet Horizon,NKY-01,Jaune,4,Non
+SIN-2026-00615,2025-11-10,2025-11-16,37,Femme,16,Moto,Renault,Brazzaville,550000,6,4,Intermédiaire,Collision,12,Lundi,Soleil,,Oui,Massengo,Mavoungou & Associés,PNR-02,Bleu,40,Non
+SIN-2025-00364,2025-10-29,2025-11-14,42,Femme,22,Camion,Suzuki,Pointe-Noire,4680000,16,0,Intermédiaire,Incendie,0,Mercredi,Orage,Non,Oui,Ngoma,Mavoungou & Associés,PNR-02,Vert,10,Non
+SIN-2025-00172,2025-12-29,2025-12-29,52,Homme,30,Utilitaire,Mitsubishi,Brazzaville,245000,0,0,Tous risques,Bris de glace,18,Lundi,Soleil,Non,Oui,Nsona,Cabinet Horizon,BZV-01,Vert,15,Non
+SIN-2026-00257,2025-02-12,2025-02-22,30,Femme,5,Citadine,Hyundai,Nkayi,1690000,10,0,Tous risques,Incendie,20,Mercredi,Pluie,Non,Oui,Ngoma,Expertise Centrale,PNR-02,Blanc,5,Non
+SIN-2026-00485,2025-03-24,2025-03-27,43,Femme,27,SUV,Mitsubishi,Pointe-Noire,675000,3,1,Intermédiaire,Collision,18,Lundi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,PNR-02,Blanc,8,Non
+SIN-2026-00055,2025-06-28,2025-07-02,38,Homme,22,SUV,Mitsubishi,DOLISIE,2165000,4,1,Tiers,Incendie,18,Samedi,Soleil,Oui,Oui,Okemba,Expert Congo,PNR-02,Jaune,1,Non
+SIN-2025-00006,2025-01-07,2025-01-09,43,Homme,27,Camion,Peugeot,Dolissie,7525000,2,0,Tiers,Vol,11,Mardi,Orage,Oui,Oui,Bouiti,Expert Congo,PNR-02,Rouge,1,Non
+SIN-2025-00554,2026-01-29,2026-02-04,36,Femme,11,Utilitaire,Ford,Brazza,1115000,6,3,Tiers,Collision,23,Jeudi,Pluie,Non,Non,Kouka,Cabinet Horizon,BZV-02,Blanc,15,Non
+SIN-2026-00313,2026-04-21,2026-04-22,37,Homme,21,suv,Nissan,Pointe-Noire,3210000,1,1,Tous risques,Sortie de route,9,Mardi,Soleil,Non,Oui,Ngoma,Expertise Centrale,NKY-01,Bleu,8,Non
+SIN-2026-00611,2026-02-26,2026-03-02,30,Homme,0,SUV,Suzuki,Pointe-Noire,4110000,4,0,Tous risques,Incendie,14,Jeudi,Soleil,Oui,Oui,Kouka,Expertise Centrale,DOL-01,Blanc,9,Non
+SIN-2025-00116,2025-04-01,2025-04-13,20,Femme,0,Citadine,Hyundai,Pte-Noire,470000,12,1,Tiers,Dégât naturel,12,Mardi,Soleil,Oui,Oui,Massengo,Expert Congo,PNR-02,Vert,1,Oui
+SIN-2026-00183,2025-03-03,2025-03-15,44,Homme,22,Camion,Ford,Pointe-Noire,1250000,12,1,Intermédiaire,Vandalisme,14,Lundi,Soleil,Non,Oui,Bouiti,Expert Congo,NKY-01,Vert,17,Non
+SIN-2026-00619,2026-01-08,2026-01-14,54,Homme,26,SUV,Mitsubishi,Braza,2440000,6,1,Tous risques,Sortie de route,21,Jeudi,Soleil,Oui,Non,Mabiala,Cabinet Atlas,BZV-01,Blanc,18,Non
+SIN-2026-00617,2026-04-05,2026-04-06,18,Femme,2,Berline,Ford,Brazzaville,1130000,1,3,Tous risques,Collision,9,Dimanche,Soleil,Oui,Oui,Bouiti,Expert Congo,NKY-01,Vert,1,Non
+SIN-2026-00225,2025-10-19,2025-11-04,57,Femme,41,SUV,Suzuki,Brazzaville,2090000,16,1,Tiers,Collision,13,Dimanche,Pluie,Oui,Oui,Kouka,Expertise Centrale,DOL-01,Bleu,1,Non
+SIN-2025-00510,2025-11-22,2025-12-13,32,Femme,11,Moto,Mercedes,Pointe-Noire,910000,21,0,Tiers,Collision,8,Samedi,Brouillard,Oui,Non,Bouiti,Cabinet Atlas,PNR-02,Blanc,3,Non
+SIN-2025-00094,2025-06-07,2025-06-09,43,Homme,,berline,Kia,Pte-Noire,1640000,2,0,Intermédiaire,Collision,2,Samedi,Soleil,Oui,Oui,Mouandza,Expert Congo,DOL-01,Jaune,1,Non
+SIN-2025-00556,2025-10-05,2025-10-15,30,Homme,5,Utilitaire,Kia,Pointe-Noire,560000,10,1,Tous risques,Vandalisme,2,Dimanche,Soleil,Non,Non,Mabiala,Cabinet Horizon,PNR-01,Blanc,28,Non
+SIN-2025-00458,2025-03-01,2025-03-01,41,Homme,18,Berline,Renault,Dolisie,225000,0,1,Tous risques,Bris de glace,16,Samedi,Nuit claire,Oui,Oui,Kouka,Mavoungou & Associés,PNR-01,Jaune,1,Non
+SIN-2025-00142,2025-11-16,2025-12-01,39,Homme,23,Citadine,Suzuki,Brazzaville,540000,15,0,Tous risques,Dégât naturel,1,Dimanche,Soleil,Non,Oui,Mabiala,Cabinet Atlas,NKY-01,Vert,35,Oui
+SIN-2025-00174,2026-02-09,2026-02-10,59,Femme,39,SUV,Kia,Nkayi,1360000,1,4,Intermédiaire,Vandalisme,5,Lundi,Pluie,Non,Non,Ngoma,Cabinet Atlas,PNR-02,Bleu,31,Oui
+SIN-2025-00192,2025-08-19,2025-08-20,25,Femme,3,SUV,Mercedes,Pointe-Noire,1495000,1,0,Tiers,Dégât naturel,18,Mardi,Pluie,Oui,Non,Mabiala,Expertise Centrale,BZV-01,Jaune,1,Non
+SIN-2026-00521,2025-05-30,2025-06-02,58,Femme,32,Berline,Suzuki,Brazzaville,3160000,3,3,Tiers,Vol,22,Vendredi,Soleil,Oui,Oui,Mabiala,Mavoungou & Associés,NKY-01,Rouge,8,Non
+SIN-2025-00210,2025-12-17,2025-12-31,24,Homme,8,Utilitaire,Mitsubishi,Ouesso,2280000,900,0,Tous risques,Vol,6,Mercredi,Soleil,Non,Oui,Nsona,Mavoungou & Associés,DOL-01,Jaune,36,Non
+SIN-2025-00038,2025-08-27,2025-09-03,76,Homme,56,Berline,Peugeot,Dolisie,1500000,7,0,Tous risques,Collision,2,Mercredi,Soleil,Non,Non,Ngoma,Expertise Centrale,DOL-01,Rouge,10,Non
+SIN-2025-00236,2026-05-09,2026-05-12,30,Homme,9,BERLINE,Mercedes,Brazzaville,145000,3,1,Intermédiaire,Bris de glace,15,Samedi,Pluie,Oui,Oui,Kouka,Cabinet Horizon,PNR-01,Vert,1,Non
+SIN-2026-00097,2026-06-11,2026-06-19,19,Homme,3,SUV,Suzuki,Pointe-Noire,1670000,8,0,Intermédiaire,Collision,1,Jeudi,Soleil,Oui,Non,Mabiala,Cabinet Horizon,DOL-01,Vert,1,Non
+SIN-2025-00164,2026-01-21,2026-01-27,,Homme,17,Moto,Kia,PNR,240000,6,4,Tous risques,Dégât naturel,6,Mercredi,Nuit claire,Non,Non,Massengo,Mavoungou & Associés,PNR-02,Bleu,16,Non
+SIN-2025-00272,2025-11-12,2025-11-14,36,Femme,17,Berline,Suzuki,Pointe-Noire,535000,2,3,Tous risques,Dégât naturel,11,Mercredi,Pluie,Non,Non,Kouka,Mavoungou & Associés,DOL-01,Bleu,19,Oui
+SIN-2026-00509,2026-04-18,2026-04-18,27,Homme,6,Citadine,Toyota,Pointe-Noire,370000,0,2,Tiers,Collision,23,Samedi,Pluie,Oui,Non,Nsona,Cabinet Horizon,BZV-02,Vert,21,Non
+SIN-2025-00302,2026-06-01,2026-06-03,24,Homme,0,SUV,Mitsubishi,Pointe-Noire,2025000,2,0,Tous risques,Collision,17,Lundi,Soleil,Oui,Non,Mouandza,Expertise Centrale,PNR-01,Jaune,4,Non
+SIN-2026-00525,2025-07-17,2025-07-17,33,Femme,17,SUV,Peugeot,POINTE-NOIRE,2780000,0,0,Tous risques,Collision,15,Jeudi,Pluie,Oui,Oui,Massengo,Expertise Centrale,BZV-02,Vert,1,Non
+SIN-2026-00279,2025-01-25,2025-01-26,32,Homme,13,SUV,Ford,Brazzaville,2335000,1,1,Tiers,Collision,11,Samedi,Soleil,Oui,Non,Mabiala,Cabinet Horizon,PNR-02,Blanc,1,Non
+SIN-2025-00340,2025-05-11,2025-05-18,26,Femme,4,Berline,Suzuki,Nkayi,260000,7,0,Tiers,Bris de glace,8,Dimanche,Soleil,Oui,Non,Kouka,Cabinet Horizon,BZV-02,Rouge,1,Non
+SIN-2025-00524,2025-04-24,2025-04-26,35,Homme,19,4x4,Nissan,Dolisie,3845000,2,2,Tiers,Collision,18,Jeudi,Nuit claire,Non,Oui,Okemba,Cabinet Atlas,NKY-01,Bleu,25,Non
+SIN-2026-00469,2026-02-06,2026-02-09,18,Homme,0,Berline,Mitsubishi,Pointe-Noire,1015000,3,0,Tous risques,Collision,1,Vendredi,Pluie,Oui,Non,Okemba,Expert Congo,PNR-02,Blanc,15,Non
+SIN-2025-00016,2025-10-18,2025-10-21,28,Homme,12,Citadine,Suzuki,Pointe-Noire,1380000,3,2,Intermédiaire,Vol,9,Samedi,Pluie,Non,Oui,Mouandza,Expert Congo,DOL-01,Blanc,1,Non
+SIN-2025-00466,2025-08-02,2025-08-14,48,Homme,27,Berline,Kia,Pointe-Noire,1580000,12,1,Intermédiaire,Vol,0,Samedi,Brouillard,Oui,Oui,Kouka,Mavoungou & Associés,PNR-01,Blanc,25,Non
+SIN-2025-00484,2026-06-04,2026-06-07,32,Femme,2,4x4,Peugeot,Ouesso,2160000,3,1,Intermédiaire,Collision,10,Jeudi,Pluie,Non,Non,Kouka,Expertise Centrale,BZV-02,Jaune,4,Non
+SIN-2025-00002,2026-06-02,2026-06-17,50,Femme,34,berline,Suzuki,Pointe-Noire,3185000,15,0,Intermédiaire,Incendie,13,Mardi,Soleil,Oui,Oui,Okemba,Cabinet Atlas,BZV-02,Rouge,27,Non
+SIN-2026-00027,2026-04-11,2026-04-11,41,Homme,6,SUV,Kia,Brazzaville,75000,0,0,Tous risques,Bris de glace,0,Samedi,Soleil,Non,Non,Okemba,Expertise Centrale,PNR-01,Blanc,3,Non
+SIN-2026-00115,2025-08-05,2025-08-06,38,Femme,22,Berline,Mercedes,Nkayi,1145000,1,0,Tous risques,Collision,17,Mardi,Soleil,Oui,Non,Ngoma,Cabinet Atlas,BZV-02,Vert,7,Non
+SIN-2025-00160,2026-06-07,2026-06-08,48,Homme,19,Moto,Renault,Pointe-Noire,260000,1,1,Tiers,Sortie de route,16,Dimanche,Soleil,Non,Oui,Kouka,Mavoungou & Associés,BZV-02,Vert,1,Oui
+SIN-2026-00575,2026-02-03,2026-02-03,60,Femme,34,Utilitaire,Mitsubishi,Ouesso,1340000,0,1,Intermédiaire,Collision,10,Mardi,Pluie,Oui,Non,Okemba,Cabinet Horizon,DOL-01,Vert,1,Non
+SIN-2026-00583,2025-04-23,2025-05-01,18,Homme,2,Utilitaire,Nissan,Pointe-Noire,600000,8,1,Tous risques,Vandalisme,6,Mercredi,Nuit claire,Oui,Oui,Massengo,Expert Congo,BZV-01,Jaune,15,Non
+SIN-2026-00221,2026-06-02,2026-06-15,,Homme,33,Utilitaire,Kia,Pointe-Noire,540000,13,0,Intermédiaire,Vandalisme,23,Mardi,Pluie,Oui,Oui,Massengo,Cabinet Horizon,PNR-02,Bleu,8,Non
+SIN-2025-00534,2026-02-13,2026-02-21,26,Homme,3,Citadine,Peugeot,Brazzaville,555000,8,1,Tiers,Vandalisme,2,Vendredi,Pluie,Non,Oui,Massengo,Expertise Centrale,PNR-01,Rouge,13,Non
+SIN-2026-00145,2026-02-01,2026-02-04,36,Femme,10,Citadine,Nissan,Brazzaville,1000000,3,0,Tous risques,Sortie de route,23,Dimanche,Pluie,Oui,Non,Nsona,Expert Congo,BZV-02,Blanc,8,Non
+SIN-2026-00547,2025-08-30,2025-09-08,53,Homme,24,SUV,Ford,Pointe-Noire,1800000,9,2,Tiers,Dégât naturel,9,Samedi,Soleil,Oui,Oui,Okemba,Expertise Centrale,PNR-02,Bleu,1,Non
+SIN-2026-00439,2026-04-16,2026-04-25,44,Femme,28,Camion,Peugeot,Brazza,7835000,9,3,Tous risques,Incendie,22,Jeudi,Nuit claire,Oui,Non,Kouka,Expert Congo,DOL-01,Blanc,32,Non
+SIN-2025-00188,2025-04-22,2025-04-25,26,Femme,10,Berline,Kia,Oyo,1175000,3,2,Tiers,Collision,21,Mardi,Soleil,Oui,Non,Okemba,Expert Congo,BZV-02,Blanc,17,Non
+SIN-2025-00244,2026-05-03,2026-05-04,48,Homme,32,Utilitaire,Kia,Pointe-Noire,1700000,1,1,Intermédiaire,Collision,18,Dimanche,Soleil,Oui,Oui,Massengo,Cabinet Horizon,DOL-01,Rouge,8,Non
+SIN-2025-00498,2025-04-26,2025-05-25,20,Femme,2,Berline,Renault,Brazzaville,1365000,29,0,Tiers,Collision,6,Samedi,Soleil,Non,Oui,Okemba,Expertise Centrale,DOL-01,Rouge,14,Non
+SIN-2026-00431,2025-07-11,2025-07-17,30,Femme,8,Citadine,Suzuki,Pointe-Noire,,6,0,Tiers,Collision,0,Vendredi,Soleil,Oui,Oui,Kouka,Expertise Centrale,PNR-01,Jaune,1,Non
+SIN-2025-00284,2026-02-28,2026-02-28,46,Homme,30,Citadine,Suzuki,Dolisie,830000,0,0,Tiers,Vol,17,Samedi,Pluie,Non,Oui,Mabiala,Expertise Centrale,BZV-01,Jaune,1,Non
+SIN-2026-00557,2026-02-03,2026-02-05,,Femme,14,Moto,Renault,Pointe-Noire,120000,2,0,Tiers,Collision,5,Mardi,Pluie,Non,Non,Mouandza,Cabinet Atlas,NKY-01,Blanc,8,Oui
+SIN-2026-00559,2026-06-19,2026-06-30,37,Homme,7,Berline,Mercedes,Nkayi,350000,11,0,Tiers,Bris de glace,21,Vendredi,Soleil,Oui,Oui,Okemba,Expert Congo,DOL-01,Blanc,16,Oui
+SIN-2025-00264,2025-03-04,2025-03-13,61,Homme,36,Moto,Toyota,Brazzaville,1030000,9,0,Tous risques,Dégât naturel,17,Mardi,Orage,Non,Non,Nsona,Expertise Centrale,BZV-02,Vert,19,Non
+SIN-2026-00243,2025-03-31,2025-04-02,34,Femme,18,Moto,Hyundai,Pointe-Noire,690000,2,0,Intermédiaire,Collision,1,Lundi,Soleil,Non,Non,Mabiala,Cabinet Horizon,DOL-01,Bleu,1,Non
+SIN-2025-00030,2026-01-01,2026-01-01,42,Femme,20,SUV,Nissan,Pointe-Noire,2065000,0,2,Tous risques,Collision,12,Jeudi,Soleil,Oui,Non,Bouiti,Mavoungou & Associés,NKY-01,Vert,14,Non
+SIN-2026-00131,2025-07-23,2025-07-29,48,Homme,25,Citadine,Kia,Brazzaville,1215000,6,0,Intermédiaire,Collision,3,Mercredi,Soleil,Non,Non,Okemba,Cabinet Atlas,DOL-01,Rouge,1,Non
+SIN-2025-00478,2026-05-03,2026-05-07,43,Homme,15,Moto,Renault,Oyo,530000,4,0,Intermédiaire,Vol,3,Dimanche,Pluie,Non,Oui,Kouka,Expertise Centrale,PNR-01,Bleu,5,Non
+SIN-2025-00496,2025-05-07,2025-05-10,42,Femme,26,Moto,Peugeot,Brazzaville,420000,3,0,Tiers,Collision,2,Mercredi,Soleil,Oui,Oui,Ngoma,Mavoungou & Associés,BZV-02,Rouge,1,Non
+SIN-2025-00504,2025-07-16,2025-07-16,53,Homme,37,Moto,Renault,Brazzaville,610000,0,0,Tous risques,Vol,19,Mercredi,Nuit claire,Non,Non,Mabiala,Expertise Centrale,BZV-01,Bleu,1,Non
+SIN-2026-00589,2025-03-18,2025-03-20,51,Homme,35,UTILITAIRE,Ford,Pointe-Noire,1410000,2,0,Intermédiaire,Collision,13,Mardi,Soleil,Oui,Oui,Ngoma,Cabinet Horizon,BZV-02,Vert,2,Non
+SIN-2026-00275,2026-05-03,2026-05-03,51,Femme,28,SUV,Nissan,Pointe-Noire,1335000,0,0,Tous risques,Dégât naturel,23,Dimanche,Soleil,Oui,Non,Bouiti,Expertise Centrale,PNR-01,Vert,1,Non
+SIN-2026-00123,2025-08-19,2025-08-27,39,Femme,13,Berline,Toyota,Brazzaville,440000,8,1,Tous risques,Collision,13,Mardi,Soleil,Non,Oui,Mabiala,Expert Congo,BZV-01,Rouge,21,Non
+SIN-2025-00212,2026-01-04,2026-01-06,-4,Femme,0,Utilitaire,Toyota,Pointe-Noire,685000,2,0,Intermédiaire,Vandalisme,12,Dimanche,Brouillard,Oui,Non,Okemba,Mavoungou & Associés,PNR-02,Rouge,13,Non
+SIN-2026-00245,2026-03-11,2026-03-17,38,Femme,7,Citadine,Nissan,Brazza,2450000,6,0,Tiers,Incendie,2,Mercredi,Soleil,Non,Oui,Kouka,Mavoungou & Associés,NKY-01,Rouge,8,Non
+SIN-2025-00034,2025-06-29,2025-07-01,44,Homme,14,Utilitaire,Hyundai,Nkayi,480000,2,1,Intermédiaire,Bris de glace,9,Dimanche,Pluie,Oui,Oui,Kouka,Cabinet Atlas,BZV-01,Jaune,4,Non
+SIN-2025-00282,2025-09-14,2025-09-15,39,Homme,8,SUV,Mitsubishi,Brazzaville,1690000,1,3,Tiers,Vol,2,Dimanche,Orage,Oui,Oui,Kouka,Expertise Centrale,BZV-01,Blanc,1,Non
+SIN-2025-00320,2025-04-27,2025-04-29,28,Homme,9,Tout-terrain,Suzuki,Pointe-Noire,2805000,2,0,Intermédiaire,Collision,22,Dimanche,Soleil,Non,Oui,Ngoma,Expert Congo,PNR-01,Bleu,1,Non
+SIN-2025-00618,2025-12-25,2025-12-25,43,Femme,22,Citadine,Toyota,Brazzaville,1260000,0,2,Intermédiaire,Vol,13,Jeudi,Pluie,Non,Oui,Mouandza,Mavoungou & Associés,PNR-01,Jaune,2,Oui
+SIN-2025-00200,2025-09-08,2025-09-19,43,Femme,25,4x4,Peugeot,Nkayi,1865000,11,0,Intermédiaire,Collision,15,Lundi,Nuit claire,Non,Oui,Nsona,Mavoungou & Associés,DOL-01,Vert,20,Non
+SIN-2025-00468,2025-08-16,2025-08-22,40,Homme,17,SUV,Kia,Brazzaville,1840000,6,0,Tous risques,Collision,1,Samedi,Nuit claire,Non,Non,Nsona,Cabinet Atlas,DOL-01,Vert,1,Non
+SIN-2026-00231,2025-05-02,2025-05-18,38,Homme,14,Citadine,Peugeot,Brazzaville,940000,16,0,Tous risques,Collision,1,Vendredi,Orage,Oui,Oui,Mouandza,Expertise Centrale,DOL-01,Bleu,25,Non
+SIN-2025-00238,2025-04-19,2025-04-24,40,Homme,19,Moto,Hyundai,Pointe-Noire,470000,5,2,Tous risques,Sortie de route,3,Samedi,Brouillard,Non,Non,Mabiala,Cabinet Atlas,BZV-02,Bleu,36,Non
+SIN-2026-00051,2025-05-03,2025-05-15,45,Femme,22,Citadine,Renault,Brazzaville,510000,12,2,Tiers,Collision,16,Samedi,Soleil,Non,Oui,Bouiti,Cabinet Horizon,BZV-01,Bleu,23,Oui
+SIN-2026-00391,2025-09-14,2025-09-15,40,Homme,14,Citadine,Renault,Pointe-Noire,580000,1,0,Tous risques,Collision,8,Dimanche,Soleil,Non,Non,Nsona,Cabinet Atlas,DOL-01,Vert,1,Non
+SIN-2025-00038,2025-08-27,2025-09-03,76,Homme,56,Berline,Peugeot,Dolisie,1500000,7,0,Tous risques,Collision,2,Mercredi,Soleil,Non,Non,Ngoma,Expertise Centrale,DOL-01,Rouge,10,Non
+SIN-2025-00026,2026-05-29,2026-05-30,39,Homme,23,Berline,Hyundai,Brazzaville,920000,1,0,Intermédiaire,Collision,22,Vendredi,Pluie,Oui,,Ngoma,Mavoungou & Associés,BZV-01,Jaune,1,Non
+SIN-2025-00112,2026-05-09,2026-05-12,19,Femme,2,Citadine,Kia,DOLISIE,245000,3,0,Tous risques,Vandalisme,7,Samedi,Nuit claire,Non,Oui,Okemba,Mavoungou & Associés,BZV-01,Blanc,5,Non
+SIN-2025-00088,2026-03-09,2026-03-12,32,Femme,16,SUV,Hyundai,Brazzaville,1165000,3,0,Intermédiaire,Collision,8,Lundi,Pluie,Oui,Non,Nsona,Cabinet Atlas,BZV-02,Jaune,17,Non
+SIN-2025-00262,2025-12-13,2025-12-14,29,Homme,13,Citadine,Suzuki,Pointe-Noire,620000,1,1,Tous risques,Collision,19,Samedi,Soleil,Non,Non,Mouandza,Cabinet Atlas,PNR-01,Vert,8,Non
+SIN-2026-00571,2025-12-28,2026-01-01,23,Homme,0,CITADINE,Kia,Dolisie,140000,4,0,Intermédiaire,Bris de glace,14,Dimanche,Pluie,Non,Non,Mabiala,Cabinet Horizon,BZV-02,Rouge,7,Non
+SIN-2026-00241,2026-04-17,2026-04-19,62,Femme,30,Citadine,Hyundai,Pointe-Noire,90000,2,40,Tous risques,Bris de glace,3,Vendredi,Brouillard,Non,Non,Kouka,Cabinet Atlas,PNR-01,Vert,13,Non
+SIN-2026-00285,2025-12-15,2025-12-26,43,Femme,27,Utilitaire,Mitsubishi,Pointe-Noire,370000,11,0,Tous risques,Bris de glace,7,Lundi,Soleil,Non,Oui,Okemba,Expert Congo,NKY-01,Bleu,1,Oui
+SIN-2026-00021,2025-01-01,2025-01-16,46,Homme,30,Camion,Mercedes,Pointe-Noire,385000,15,0,Tous risques,Bris de glace,16,Mercredi,Nuit claire,Oui,Non,Mouandza,Expertise Centrale,BZV-01,Blanc,1,Non
+SIN-2026-00165,2025-05-14,2025-05-17,36,Femme,10,Citadine,Ford,Pointe-Noire,610000,3,3,Tiers,Collision,19,Mercredi,Pluie,Oui,Oui,Mouandza,Expertise Centrale,BZV-01,Bleu,1,Non
+SIN-2026-00365,2025-03-16,2025-03-17,30,Homme,14,SUV,Peugeot,Pointe-Noire,715000,1,0,Tiers,Vandalisme,4,Dimanche,Pluie,Non,Non,Ngoma,Cabinet Horizon,NKY-01,Bleu,5,Non
+SIN-2026-00017,2025-07-16,2025-07-23,43,Femme,24,Utilitaire,Suzuki,Pointe-Noire,,7,3,Tous risques,Vol,6,Mercredi,Nuit claire,Non,Non,Bouiti,Mavoungou & Associés,PNR-02,Blanc,31,Oui
+SIN-2025-00228,2025-04-11,2025-04-11,31,Femme,0,Berline,Peugeot,Ouesso,110000,0,3,Tiers,Bris de glace,23,Vendredi,Pluie,Non,Oui,Kouka,Cabinet Horizon,PNR-01,Jaune,1,Non
+SIN-2026-00353,2025-07-12,2025-07-24,57,Homme,39,Citadine,Toyota,Oyo,540000,12,1,Intermédiaire,Vandalisme,16,Samedi,Orage,Oui,Non,Bouiti,Expertise Centrale,DOL-01,Jaune,32,Non
+SIN-2025-00210,2025-12-17,2025-12-31,24,Homme,8,Utilitaire,Mitsubishi,Ouesso,2280000,900,0,Tous risques,Vol,6,Mercredi,Soleil,Non,Oui,Nsona,Mavoungou & Associés,DOL-01,Jaune,36,Non
+SIN-2026-00581,2025-01-11,2025-01-12,62,Homme,44,Citadine,Kia,Pointe-Noire,950000,1,0,Intermédiaire,Vol,12,Samedi,Soleil,Non,Oui,Mouandza,Mavoungou & Associés,PNR-01,Vert,1,Non
+SIN-2025-00366,2025-06-04,2025-06-05,43,Femme,22,SUV,Nissan,Dolisie,2155000,1,0,Tous risques,Collision,21,Mercredi,Soleil,Oui,Non,Massengo,Expertise Centrale,PNR-01,Jaune,1,Non
+SIN-2025-00040,2025-11-13,2025-11-16,56,Femme,40,Citadine,Renault,Pointe-Noire,635000,3,1,Intermédiaire,Collision,21,Jeudi,Soleil,Non,Oui,Massengo,Cabinet Horizon,BZV-01,Jaune,11,Non
+SIN-2026-00511,2025-10-02,2025-10-03,47,Homme,28,Berline,Nissan,Ouesso,930000,1,0,Tous risques,Vol,4,Jeudi,Brouillard,Non,Oui,Okemba,Mavoungou & Associés,BZV-01,Blanc,28,Oui
+SIN-2025-00346,2025-08-13,2025-08-21,33,Femme,17,Berline,Renault,Pointe-Noire,135000,8,0,Intermédiaire,Bris de glace,2,Mercredi,Soleil,Oui,Non,Bouiti,Expertise Centrale,PNR-02,Blanc,3,Non
+SIN-2025-00220,2025-03-26,2025-03-26,31,Femme,7,Berline,Mercedes,Brazzaville,-250000,0,0,Tiers,Collision,9,Mercredi,Soleil,Non,Non,Okemba,Mavoungou & Associés,PNR-01,Bleu,1,Non
+SIN-2026-00393,2025-08-14,2025-08-19,40,Femme,24,Utilitaire,Mercedes,Oyo,1285000,5,0,Tous risques,Collision,20,Jeudi,Pluie,Oui,Non,Massengo,Mavoungou & Associés,BZV-01,Vert,5,Non
+SIN-2026-00483,2025-03-22,2025-04-05,46,Femme,19,Berline,Mercedes,Dolisie,445000,14,0,Intermédiaire,Collision,4,Samedi,Pluie,Non,Non,Kouka,Expertise Centrale,BZV-02,Blanc,22,Non
+SIN-2025-00196,2025-12-20,2025-12-22,18,Homme,2,SUV,Mercedes,Brazzaville,2260000,2,2,Intermédiaire,Collision,9,Samedi,,Non,Oui,Massengo,Mavoungou & Associés,NKY-01,Bleu,1,Non
+SIN-2025-00552,2025-03-09,2025-03-10,52,Femme,31,SUV,Hyundai,Dolisie,925000,1,1,Intermédiaire,Vandalisme,5,Dimanche,Soleil,Non,Non,Mouandza,Expert Congo,DOL-01,Blanc,13,Non
+SIN-2026-00085,2025-01-17,2025-01-18,35,Femme,13,Utilitaire,Peugeot,Nkayi,8270000,1,0,Tous risques,Incendie,16,Vendredi,Soleil,Oui,Oui,Nsona,Mavoungou & Associés,BZV-01,Jaune,6,Non
+SIN-2025-00564,2025-12-01,2025-12-10,54,Femme,23,Utilitaire,Hyundai,Braza,,9,0,Tiers,Bris de glace,12,Lundi,Pluie,Non,,Massengo,Mavoungou & Associés,DOL-01,Jaune,6,Non
+SIN-2026-00001,2026-04-23,2026-04-30,18,Homme,2,4x4,Hyundai,Nkayi,3735000,7,2,Tiers,Incendie,15,Jeudi,Brouillard,Non,Oui,Bouiti,Mavoungou & Associés,PNR-02,Bleu,16,Non
+SIN-2026-00011,2025-01-30,2025-02-04,36,Femme,6,Berline,Mercedes,Brazzaville,1765000,5,2,Tous risques,Vol,6,Jeudi,Pluie,Non,Oui,Bouiti,Expertise Centrale,NKY-01,Blanc,4,Non
+SIN-2026-00503,2025-02-15,2025-02-26,30,Femme,12,Moto,Toyota,Pointe-Noire,75000,11,0,Tiers,Bris de glace,15,Samedi,Pluie,Oui,Non,Okemba,Cabinet Atlas,NKY-01,Blanc,4,Non
+SIN-2026-00217,2025-11-20,2025-11-23,43,Femme,27,Utilitaire,Mercedes,Pointe-Noire,600000,3,1,Intermédiaire,Vandalisme,14,Jeudi,Nuit claire,Non,Non,Mouandza,Expertise Centrale,PNR-02,Jaune,12,Oui
+SIN-2026-00577,2025-11-10,2025-11-15,44,Femme,28,Berline,Suzuki,Nkayi,1220000,5,0,Tiers,Collision,14,Lundi,,Non,Oui,Okemba,Cabinet Horizon,PNR-02,Jaune,1,Non
+SIN-2026-00155,2025-03-11,2025-03-17,42,Homme,22,Citadine,Mitsubishi,DOLISIE,2655000,6,2,Tiers,Vol,18,Mardi,Brouillard,Non,Oui,Massengo,Cabinet Atlas,PNR-01,Jaune,35,Non
+SIN-2025-00230,2026-05-07,2026-05-12,41,Femme,25,SUV,Mitsubishi,Pointe-Noire,3445000,5,0,Tiers,Vol,5,Jeudi,Soleil,Oui,Oui,Kouka,Expertise Centrale,NKY-01,Bleu,4,Non
+SIN-2025-00170,2025-12-05,2025-12-08,39,Femme,18,4x4,Peugeot,Pointe-Noire,3215000,3,1,Intermédiaire,Collision,9,Vendredi,Soleil,Oui,Non,,Expert Congo,PNR-01,Bleu,15,Oui
+SIN-2025-00574,2026-02-06,2026-02-18,38,Homme,12,Utilitaire,Renault,Pointe-Noire,1485000,12,1,Tous risques,Collision,5,Vendredi,Soleil,Non,Non,Ngoma,Mavoungou & Associés,NKY-01,Rouge,11,Non
+SIN-2025-00018,2025-09-16,2025-09-16,21,Femme,5,Berline,Mitsubishi,Brazza,2200000,0,1,Intermédiaire,Incendie,5,Mardi,Pluie,Oui,Oui,Ngoma,Cabinet Atlas,PNR-02,Blanc,5,Non
+SIN-2025-00078,2025-11-23,2025-11-26,37,Femme,14,SUV,Kia,Pointe-Noire,3020000,3,0,Intermédiaire,Dégât naturel,0,Dimanche,Soleil,Oui,Non,Massengo,Cabinet Atlas,BZV-02,Rouge,1,Non
+SIN-2025-00528,2025-07-08,2025-07-11,26,Femme,0,Citadine,Suzuki,Ouesso,930000,3,1,Tiers,Dégât naturel,20,Mardi,Soleil,Non,Non,Bouiti,Expert Congo,PNR-02,Jaune,11,Non
+SIN-2026-00311,2025-11-25,2025-11-26,60,Femme,37,Utilitaire,Ford,,160000,1,2,Tiers,Bris de glace,19,Mardi,Pluie,Oui,Non,Nsona,Expert Congo,DOL-01,Rouge,1,Non
+SIN-2026-00429,2025-08-02,2025-08-10,52,Homme,36,SUV,Nissan,Ouesso,1535000,8,0,Intermédiaire,Collision,7,Samedi,Nuit claire,Non,Non,Okemba,Cabinet Atlas,BZV-01,Rouge,3,Non
+SIN-2025-00392,2025-05-08,2025-05-08,47,Homme,16,4x4,Nissan,Ouesso,1285000,0,2,Tous risques,Collision,13,Jeudi,Pluie,Oui,Non,Massengo,Cabinet Horizon,PNR-01,Jaune,1,Oui
+SIN-2025-00060,2025-03-17,2025-03-24,39,Homme,13,Moto,Mitsubishi,Brazzaville,510000,7,0,Tiers,Collision,7,Lundi,Nuit claire,Non,Non,Kouka,Cabinet Atlas,BZV-01,Blanc,1,Non
+SIN-2026-00327,2025-10-27,2025-10-28,35,Femme,11,Citadine,Renault,Pointe-Noire,495000,1,0,Tiers,Collision,15,Lundi,Pluie,Oui,Non,Bouiti,Expert Congo,BZV-02,Rouge,1,Non
+SIN-2026-00457,2025-06-06,2025-06-12,30,Femme,7,Berline,Peugeot,Pointe-Noire,120000,6,0,Tiers,Bris de glace,9,Vendredi,Soleil,Non,Oui,Bouiti,Expert Congo,DOL-01,Bleu,6,Oui
+SIN-2026-00271,2025-04-16,2025-04-17,37,Homme,21,SUV,Peugeot,Pointe-Noire,585000,1,0,Intermédiaire,Bris de glace,7,Mercredi,Pluie,Oui,Oui,Nsona,Mavoungou & Associés,BZV-02,Rouge,1,Non
+SIN-2026-00083,2026-05-18,2026-05-21,51,Homme,33,Utilitaire,Mitsubishi,Oyo,,3,0,Tiers,Incendie,1,Lundi,Soleil,Non,Oui,Mouandza,Expertise Centrale,BZV-01,Vert,23,Non
+SIN-2026-00141,2025-07-29,2025-07-31,46,Femme,22,4x4,Peugeot,Dolisie,1700000,2,0,Tous risques,Collision,1,Mardi,Soleil,Non,Non,Bouiti,Cabinet Atlas,NKY-01,Vert,13,Non
+SIN-2025-00362,2025-09-16,2025-09-21,51,Homme,22,SUV,Mitsubishi,BRAZZAVILLE,1480000,5,0,Intermédiaire,Collision,10,Mardi,Pluie,Oui,Non,Mabiala,Mavoungou & Associés,BZV-02,Bleu,12,Non
+SIN-2026-00413,2026-05-26,2026-05-28,46,Homme,30,Berline,Nissan,Brazzaville,275000,2,1,Tous risques,Bris de glace,8,Mardi,Brouillard,Oui,Non,Ngoma,Mavoungou & Associés,PNR-01,Blanc,1,Non
+SIN-2025-00542,2026-01-17,2026-01-17,46,Femme,30,Citadine,Nissan,Pointe-Noire,785000,0,1,Tous risques,Collision,10,Samedi,Soleil,Non,Non,,Cabinet Atlas,NKY-01,Vert,21,Non
+SIN-2026-00443,2025-08-04,2025-08-05,25,Femme,2,4x4,Mitsubishi,Pointe-Noire,3050000,1,0,Intermédiaire,Collision,16,Lundi,Soleil,Oui,Non,Bouiti,Mavoungou & Associés,PNR-01,Blanc,1,Oui
+SIN-2026-00307,2026-05-14,2026-05-17,32,Femme,14,Citadine,Hyundai,Pointe-Noire,175000,3,1,Tiers,Dégât naturel,3,Jeudi,Pluie,Oui,Oui,Kouka,Expertise Centrale,PNR-02,Blanc,7,Non
+SIN-2025-00380,2025-10-08,2025-10-30,47,Femme,26,4x4,Nissan,Brazzaville,5000000,22,0,Tous risques,Vol,11,Mercredi,Soleil,Oui,Non,Ngoma,Expertise Centrale,PNR-01,Vert,34,Non
+SIN-2026-00409,2025-04-07,2025-04-13,54,Femme,30,Berline,Mercedes,Brazzaville,900000,6,2,Tiers,Collision,5,Lundi,Brouillard,Non,Non,,Cabinet Atlas,PNR-01,Blanc,14,Non
+SIN-2026-00061,2025-05-26,2025-05-28,20,Femme,4,Utilitaire,Peugeot,Pointe-Noire,5090000,2,1,Tiers,Vol,11,Lundi,Pluie,Oui,Non,Okemba,Cabinet Horizon,PNR-01,Jaune,19,Oui
+SIN-2026-00167,2025-03-29,2025-04-03,39,Homme,23,Moto,Nissan,Pointe-Noire,75000,5,0,Intermédiaire,Bris de glace,15,Samedi,Soleil,Oui,Non,Kouka,Cabinet Atlas,BZV-01,Blanc,1,Non
+SIN-2026-00359,2025-04-11,2025-04-12,38,Homme,10,Berline,Nissan,Dolisie,240000,1,2,Intermédiaire,Bris de glace,18,Vendredi,Soleil,Non,Non,Massengo,Expert Congo,BZV-01,Vert,3,Non
+SIN-2026-00587,2025-01-02,2025-01-14,46,Femme,17,SUV,Mercedes,Brazzaville,2765000,12,2,Tiers,Collision,14,Jeudi,Nuit claire,Non,Oui,Bouiti,Expert Congo,NKY-01,Bleu,29,Oui
+SIN-2025-00334,2025-01-06,2025-01-19,,Homme,29,SUV,Mercedes,Brazzaville,1300000,13,0,Tous risques,Collision,2,Lundi,Soleil,Oui,Non,Bouiti,Expertise Centrale,BZV-01,Vert,13,Non
+SIN-2025-00570,2025-01-29,2025-01-29,30,Homme,37,Berline,Kia,Nkayi,2790000,0,1,Tiers,Vol,11,Mercredi,Nuit claire,Oui,Oui,Ngoma,Expertise Centrale,DOL-01,Vert,4,Non
+SIN-2026-00563,2025-12-21,2025-12-24,43,Femme,13,Utilitaire,Ford,Brazzaville,1945000,3,1,Tiers,Incendie,8,Dimanche,Orage,Oui,Oui,Massengo,Cabinet Horizon,BZV-02,Jaune,13,Non
+SIN-2025-00058,2025-12-03,2025-12-06,35,Femme,19,Utilit.,Ford,Nkayi,2140000,3,0,Tiers,Sortie de route,9,Mercredi,Soleil,Oui,Oui,Okemba,Expert Congo,BZV-01,Jaune,1,Non
+SIN-2025-00128,2026-01-28,2026-01-28,50,Femme,25,Berline,Ford,Dolisie,210000,0,1,Tiers,Bris de glace,1,Mercredi,Soleil,Non,Oui,Mabiala,Mavoungou & Associés,DOL-01,Bleu,1,Non
+SIN-2026-00043,2026-01-09,2026-01-09,30,Homme,2,Berline,Mitsubishi,Pointe-Noire,905000,0,0,Tiers,Collision,20,Vendredi,Soleil,Oui,Oui,Bouiti,Expertise Centrale,PNR-01,Bleu,1,Non
+SIN-2025-00338,2025-12-02,2025-12-04,18,Femme,2,Utilitaire,Mitsubishi,Dolisie,990000,2,0,Intermédiaire,Vandalisme,2,Mardi,Pluie,Non,Oui,Ngoma,Mavoungou & Associés,PNR-01,Vert,14,Non
+SIN-2026-00613,2026-02-27,2026-02-28,52,Homme,26,Citadine,Hyundai,Pointe-Noire,785000,1,2,Tiers,Collision,0,Vendredi,Nuit claire,Non,Oui,Ngoma,Cabinet Horizon,NKY-01,Bleu,15,Non
+SIN-2026-00049,2025-06-01,2025-06-02,31,Homme,7,SUV,Nissan,Pointe-Noire,1410000,1,0,Tous risques,Vandalisme,14,Dimanche,Orage,Oui,Oui,Massengo,Expertise Centrale,BZV-01,Jaune,1,Non
+SIN-2025-00092,2025-02-12,2025-03-03,37,Femme,21,Moto,Toyota,Nkayi,310000,19,0,Tiers,Collision,8,Mercredi,Pluie,Non,Non,Mabiala,Cabinet Atlas,DOL-01,Vert,9,Non
+SIN-2026-00179,2025-05-07,2025-05-08,40,Femme,24,SUV,Ford,Pointe-Noire,2645000,1,0,Tous risques,Incendie,17,Mercredi,Nuit claire,Oui,Oui,,Mavoungou & Associés,PNR-01,Rouge,16,Non
+SIN-2026-00375,2025-05-24,2025-05-25,28,Femme,9,Utilitaire,Mitsubishi,Ouesso,1240000,1,1,Intermédiaire,Collision,2,Samedi,Pluie,Non,Non,Mouandza,Expert Congo,NKY-01,Vert,1,Oui
+SIN-2026-00007,2025-04-10,2025-04-11,42,Femme,19,SUV,Peugeot,Pointe-Noire,780000,1,1,Tous risques,Vandalisme,19,Jeudi,Soleil,Oui,,Massengo,Cabinet Atlas,BZV-02,Jaune,1,Non
+SIN-2025-00440,2026-05-03,2026-05-05,48,Homme,30,SUV,Kia,Nkayi,1930000,2,7,Tiers,Dégât naturel,14,Dimanche,Brouillard,Oui,Non,Okemba,Expertise Centrale,PNR-02,Rouge,10,Oui
+SIN-2025-00048,2025-07-12,2025-07-27,51,Femme,26,berline,Ford,Nkayi,1020000,15,0,Tous risques,Vol,8,Samedi,Nuit claire,Non,Oui,Nsona,Cabinet Horizon,PNR-02,Bleu,23,Non
+SIN-2026-00009,2026-03-13,2026-03-16,30,Femme,0,Citadine,Mitsubishi,NKAYI,515000,3,0,Intermédiaire,Vandalisme,18,Vendredi,Pluie,Non,Non,Bouiti,Mavoungou & Associés,NKY-01,Bleu,13,Non
+SIN-2025-00138,2026-05-15,2026-05-15,18,Femme,0,citadine,Mercedes,Pointe-Noire,340000,0,0,Tiers,Collision,16,Vendredi,Nuit claire,Non,Non,Mabiala,Expertise Centrale,BZV-01,Blanc,8,Non
+SIN-2026-00015,2026-06-04,2026-06-06,25,Homme,,Moto,Nissan,Brazzaville,410000,2,0,Tous risques,Collision,21,Jeudi,Pluie,Non,Oui,Okemba,Expert Congo,DOL-01,Jaune,26,Oui
+SIN-2025-00602,2026-01-06,2026-01-08,46,Homme,30,Berline,Ford,Nkayi,800000,2,1,Tous risques,Dégât naturel,8,Mardi,Pluie,Oui,Oui,Massengo,Expertise Centrale,BZV-01,Bleu,9,Non
+SIN-2025-00608,2025-02-23,2025-03-10,54,Homme,33,suv,Suzuki,Dolisie,1105000,15,0,Tous risques,Vol,15,Dimanche,Soleil,Oui,Oui,Kouka,Mavoungou & Associés,BZV-01,Blanc,14,Oui
+SIN-2025-00080,2025-08-03,2025-08-15,34,Homme,15,Citadine,Renault,Oyo,1400000,12,1,Intermédiaire,Vol,4,Dimanche,Pluie,Oui,Oui,Mabiala,Cabinet Horizon,DOL-01,Bleu,1,Non
+SIN-2026-00013,2026-04-17,2026-04-18,39,Femme,23,Moto,Peugeot,Pointe-Noire,85000,1,0,Tiers,Bris de glace,3,Vendredi,Pluie,Oui,Non,Kouka,Expertise Centrale,NKY-01,Vert,15,Non
+SIN-2025-00560,2026-04-27,2026-05-04,51,Homme,32,citadine,Ford,Brazzaville,850000,7,0,Intermédiaire,Sortie de route,0,Lundi,Brouillard,Oui,Non,Okemba,Expertise Centrale,PNR-02,Vert,7,Non
+SIN-2025-00368,2026-02-12,2026-02-14,33,Femme,17,Citadine,Mercedes,Dolisie,235000,2,1,Tous risques,Bris de glace,15,Jeudi,Pluie,Non,Non,Mouandza,Expert Congo,PNR-02,Bleu,8,Non
+SIN-2025-00350,2026-04-01,2026-04-01,25,Homme,0,Citadine,Hyundai,Pointe-Noire,1030000,0,0,Tiers,Sortie de route,8,Mercredi,Soleil,Oui,Non,Massengo,Expert Congo,BZV-01,Vert,4,Non
+SIN-2026-00573,2025-02-14,2025-02-14,36,Femme,15,SUV,Ford,,,0,0,Tiers,Sortie de route,4,Vendredi,Orage,Oui,Non,Okemba,Cabinet Atlas,BZV-01,Jaune,1,Non
+SIN-2025-00432,2025-09-20,2025-09-25,56,Femme,32,4x4,Ford,Pointe-Noire,1225000,5,0,Intermédiaire,Dégât naturel,20,Samedi,Pluie,Oui,Oui,Massengo,Cabinet Horizon,BZV-02,Blanc,3,Non
+SIN-2026-00459,2025-02-16,2025-02-16,44,Homme,28,Citadine,Mercedes,Pointe-Noire,695000,0,0,Intermédiaire,Dégât naturel,0,Dimanche,Soleil,Non,Non,Okemba,Mavoungou & Associés,BZV-01,Blanc,19,Oui
+SIN-2026-00387,2026-05-11,2026-05-15,32,Femme,12,Utilitaire,Suzuki,Pointe-Noire,155000,4,0,Intermédiaire,Bris de glace,22,Lundi,Orage,Oui,Oui,Nsona,Expertise Centrale,PNR-01,Jaune,4,Non
+SIN-2026-00005,2026-01-29,2026-02-03,39,Femme,13,Berline,Toyota,Brazzaville,830000,5,1,Intermédiaire,Collision,5,Jeudi,Soleil,Oui,Non,Bouiti,Mavoungou & Associés,BZV-01,Jaune,15,Non
+SIN-2026-00417,2025-10-03,2025-10-04,29,Femme,3,SUV,Toyota,Ouesso,2525000,1,0,Tous risques,Collision,15,Vendredi,Soleil,Non,Oui,Nsona,Cabinet Atlas,NKY-01,Rouge,9,Non
+SIN-2026-00541,2025-04-02,2025-04-05,49,Femme,33,Berline,Kia,Pointe-Noire,835000,3,0,Tous risques,Sortie de route,9,Mercredi,Brouillard,Oui,Non,Kouka,Cabinet Atlas,PNR-01,Blanc,12,Non
+SIN-2026-00101,2025-11-11,2025-11-17,56,Homme,23,Berline,Renault,Pointe-Noire,2090000,6,0,Tous risques,Collision,18,Mardi,Soleil,Non,Non,Mabiala,Expert Congo,PNR-01,Blanc,3,Non
+SIN-2026-00377,2025-02-21,2025-03-07,42,Homme,15,4x4,Mitsubishi,Pointe-Noire,3365000,14,3,Tous risques,Collision,20,Vendredi,Soleil,Non,Oui,Bouiti,Expert Congo,DOL-01,Blanc,17,Non
+SIN-2026-00077,2026-05-09,2026-05-29,28,Homme,6,Camion,Mercedes,Pointe-Noire,2880000,20,0,Tous risques,Sortie de route,0,Samedi,Soleil,Oui,Non,Massengo,Cabinet Atlas,BZV-01,Vert,16,Non
+SIN-2026-00609,2025-08-08,2025-08-09,33,Homme,0,SUV,Renault,Pointe-Noire,3725000,1,0,Tiers,Vol,5,Vendredi,Pluie,Non,Oui,Ngoma,Mavoungou & Associés,BZV-02,Blanc,11,Non
+SIN-2025-00356,2025-12-10,2025-12-11,44,Homme,53,Berline,Suzuki,Dolisie,1675000,1,0,Tiers,Collision,23,Mercredi,Soleil,Non,Oui,Mabiala,Expert Congo,NKY-01,Bleu,7,Non
+SIN-2026-00045,2025-07-26,2025-07-28,43,Homme,14,CAMION,Renault,Brazzaville,4505000,2,0,Tiers,Collision,17,Samedi,Soleil,Oui,Non,Okemba,Cabinet Horizon,DOL-01,Blanc,13,Non
+SIN-2026-00239,2026-02-14,2026-02-26,30,Femme,14,Moto,Peugeot,Pointe-Noire,520000,12,0,Tiers,Sortie de route,5,Samedi,Soleil,,Non,Okemba,Cabinet Horizon,DOL-01,Blanc,1,Non
+SIN-2025-00360,2025-02-14,2025-02-16,39,Femme,23,Utilitaire,Peugeot,Pointe-Noire,1630000,2,0,Tous risques,Collision,8,Vendredi,Nuit claire,Non,Non,Okemba,Mavoungou & Associés,BZV-02,Rouge,3,Non
+SIN-2026-00527,2025-01-01,2025-01-01,26,Homme,0,4x4,Suzuki,Brazzaville,4170000,0,0,Tiers,Sortie de route,15,Mercredi,Soleil,Non,Non,Nsona,Expert Congo,BZV-02,Bleu,1,Non
+SIN-2025-00150,2026-03-08,2026-03-12,26,Femme,0,Berline,Renault,Pointe-Noire,570000,4,0,Tous risques,Collision,5,Dimanche,Soleil,Oui,Non,Mabiala,Mavoungou & Associés,NKY-01,Vert,6,Non
+SIN-2025-00584,2025-04-29,2025-04-29,20,Femme,0,Citadine,Kia,Pointe-Noire,220000,0,2,Tiers,Collision,5,Mardi,Orage,Oui,Oui,Ngoma,Expertise Centrale,NKY-01,Vert,1,Non
+SIN-2026-00229,2025-09-07,2025-09-08,41,Femme,19,Citadine,Nissan,Pointe-Noire,445000,1,0,Tous risques,Collision,4,Dimanche,Soleil,Oui,Oui,Mouandza,Expert Congo,PNR-01,Jaune,14,Non
+SIN-2025-00214,2026-04-10,2026-04-15,51,Homme,35,Utilitaire,Mitsubishi,Brazzaville,1435000,5,0,Tous risques,Collision,8,Vendredi,Soleil,Non,Non,Mouandza,Cabinet Horizon,PNR-01,Rouge,4,Non
+SIN-2026-00321,2025-11-27,2025-11-29,37,Homme,21,Moto,Renault,Brazzaville,500000,2,1,Tiers,Sortie de route,18,Jeudi,Soleil,Oui,Non,Kouka,Mavoungou & Associés,BZV-01,Bleu,2,Non
+SIN-2026-00347,2026-05-12,2026-05-17,52,Homme,,Citadine,Ford,Nkayi,655000,5,0,Tiers,Collision,3,Mardi,Pluie,Non,Oui,Kouka,Mavoungou & Associés,PNR-01,Bleu,7,Non
+SIN-2025-00532,2025-06-05,2025-06-22,39,Femme,23,Berline,Peugeot,Brazzaville,1845000,17,1,Tous risques,Vol,3,Jeudi,Orage,Non,Non,Nsona,Cabinet Horizon,BZV-01,Rouge,66,Oui
+SIN-2026-00337,2025-01-18,2025-01-26,38,Femme,19,4x4,Kia,Oyo,1830000,8,8,Tiers,Collision,23,Samedi,Pluie,Non,Non,Bouiti,Cabinet Horizon,BZV-01,Bleu,39,Non
+SIN-2026-00549,2025-08-24,2025-08-24,42,Homme,20,Utilitaire,Nissan,Brazzaville,4575000,0,0,Tiers,Incendie,17,Dimanche,Soleil,Non,Oui,Kouka,Expert Congo,DOL-01,Vert,4,Non
+SIN-2026-00035,2025-05-31,2025-06-04,40,Femme,22,4x4,Mitsubishi,Pointe-Noire,3140000,4,0,Tous risques,Sortie de route,16,Samedi,Pluie,Oui,Oui,Okemba,Expert Congo,PNR-01,Bleu,13,Non
+SIN-2025-00250,2026-05-20,2026-05-22,19,Homme,3,Citadine,Ford,Pointe Noire,980000,2,0,Tous risques,Sortie de route,4,Mercredi,Soleil,Oui,Oui,Ngoma,Mavoungou & Associés,BZV-01,Blanc,1,Non
+SIN-2026-00087,2025-04-24,2025-04-26,35,Homme,2,Citadine,Kia,Pointe-Noire,1310000,2,2,Tous risques,Collision,0,Jeudi,Nuit claire,Non,Non,Bouiti,Expert Congo,NKY-01,Rouge,19,Non
+SIN-2025-00372,2025-07-27,2025-08-04,44,Femme,28,Citadine,Kia,Ouesso,515000,8,2,Tous risques,Vandalisme,8,Dimanche,Soleil,Oui,Oui,Massengo,Expertise Centrale,PNR-02,Rouge,11,Non
+SIN-2025-00480,2025-12-17,2025-12-18,40,Femme,15,Berline,Toyota,Nkayi,1515000,1,1,Intermédiaire,Vol,4,Mercredi,Pluie,Oui,Oui,Okemba,Mavoungou & Associés,PNR-01,Bleu,1,Non
+SIN-2025-00122,2025-02-10,2025-02-12,18,Femme,,4x4,Nissan,Pointe-Noire,3575000,2,0,Tiers,Collision,19,Lundi,Soleil,Non,Non,Nsona,Expertise Centrale,DOL-01,Bleu,8,Non
+SIN-2026-00463,2025-11-18,2025-11-25,24,Homme,0,Berline,Hyundai,Oyo,1475000,7,1,Intermédiaire,Sortie de route,13,Mardi,Soleil,Non,Non,Kouka,Cabinet Horizon,BZV-01,Bleu,1,Non
+SIN-2026-00403,2026-04-11,2026-04-14,18,Homme,0,Citadine,Mercedes,Pointe-Noire,525000,3,0,Tous risques,Dégât naturel,20,Samedi,Pluie,Non,Oui,Kouka,Cabinet Atlas,BZV-01,Bleu,26,Non
+SIN-2026-00361,2026-05-25,2026-06-21,48,Femme,32,SUV,Mercedes,Ouesso,2520000,27,0,Tiers,Collision,3,Lundi,Orage,,Non,Nsona,Cabinet Horizon,DOL-01,Bleu,38,Non
+SIN-2026-00251,2025-08-16,2025-08-18,18,Homme,0,Utilitaire,Toyota,Pointe-Noire,685000,2,0,Tous risques,Collision,21,Samedi,Nuit claire,Non,Non,Mabiala,Cabinet Atlas,DOL-01,Rouge,2,Non
+SIN-2025-00110,2025-12-10,2025-12-11,23,Femme,7,Utilitaire,Kia,Nkayi,2010000,1,4,Tous risques,Vol,11,Mercredi,,Non,Oui,Mouandza,Mavoungou & Associés,BZV-02,Vert,19,Non
+SIN-2026-00607,2026-03-23,2026-03-30,41,Femme,25,Berline,Suzuki,Brazzaville,6545000,7,0,Tous risques,Collision,13,Lundi,Pluie,Non,Non,Kouka,Cabinet Horizon,PNR-01,Rouge,36,Oui
+SIN-2026-00355,2026-05-25,2026-05-27,36,Homme,20,Berline,Hyundai,Brazzaville,945000,2,1,Tous risques,Collision,21,Lundi,Soleil,Non,Oui,Nsona,Cabinet Horizon,PNR-01,Blanc,3,Non
+SIN-2025-00472,2026-04-06,2026-04-06,31,Homme,15,Citadine,Kia,Ouesso,1825000,0,0,Tous risques,Vol,0,Lundi,Soleil,Non,Oui,Mabiala,Expert Congo,PNR-01,Bleu,7,Non
+SIN-2025-00536,2025-02-01,2025-03-22,38,Femme,47,Berline,Kia,Pointe-Noire,505000,49,0,Intermédiaire,Bris de glace,3,Samedi,Brouillard,Oui,Oui,Kouka,Cabinet Atlas,BZV-02,Vert,31,Non
+SIN-2025-00616,2025-05-03,2025-05-03,46,Homme,24,S.U.V,Mercedes,Pointe-Noire,1485000,0,3,Tiers,Collision,10,Samedi,Nuit claire,Oui,Non,Mouandza,Cabinet Horizon,NKY-01,Vert,35,Oui
+SIN-2025-00190,2026-02-01,2026-02-14,52,Femme,23,Utilitaire,Hyundai,Pointe-Noire,1155000,13,0,Tiers,Collision,14,Dimanche,Orage,Oui,Non,Okemba,Cabinet Horizon,PNR-01,Jaune,1,Non
+SIN-2025-00430,2026-04-10,2026-04-10,43,Femme,27,Utilitaire,Ford,Pointe-Noire,215000,0,0,Tous risques,Bris de glace,17,Vendredi,Pluie,Oui,Non,Nsona,Cabinet Atlas,BZV-01,Vert,10,Oui
+SIN-2026-00477,2025-01-27,2025-01-29,37,Femme,21,Berline,Hyundai,Pointe-Noire,1165000,2,0,Intermédiaire,Collision,6,Lundi,Soleil,Non,Non,Mouandza,Cabinet Horizon,PNR-02,Bleu,4,Non
+SIN-2026-00207,2025-01-08,2025-01-23,42,Homme,17,Berline,Mitsubishi,,975000,15,1,Tous risques,Dégât naturel,18,Mercredi,Orage,Oui,Oui,Nsona,Expert Congo,DOL-01,Jaune,1,Non
+SIN-2025-00490,2025-03-12,2025-03-14,20,Homme,0,Berline,Renault,Nkayi,1060000,2,1,Tiers,Collision,5,Mercredi,Soleil,Oui,Non,Mouandza,Mavoungou & Associés,PNR-02,Vert,4,Non
+SIN-2026-00335,2025-03-19,2025-03-24,77,Femme,58,Camion,Renault,Pointe-Noire,3830000,5,0,Tous risques,Sortie de route,7,Mercredi,Orage,Non,Non,Okemba,Expertise Centrale,PNR-02,Bleu,8,Non
+SIN-2026-00339,2026-03-22,2026-03-22,30,Homme,10,Berline,Suzuki,Pointe-Noire,1370000,0,0,Tous risques,Sortie de route,3,Dimanche,Orage,Non,Oui,Kouka,Expertise Centrale,PNR-01,Jaune,12,Non
+SIN-2026-00081,2025-04-28,2025-04-30,42,Femme,26,Citadine,Ford,Ouesso,985000,2,0,Intermédiaire,Vol,16,Lundi,Pluie,Non,Oui,Mouandza,Cabinet Horizon,NKY-01,Bleu,1,Non
+SIN-2025-00268,2025-10-11,2025-10-21,41,Homme,21,UTILITAIRE,Toyota,Ouesso,4350000,10,1,Tiers,Vol,0,Samedi,Soleil,Oui,Oui,Nsona,Cabinet Horizon,NKY-01,Bleu,21,Non
+SIN-2025-00558,2026-02-12,2026-02-13,63,Femme,40,Berline,Toyota,Nkayi,-5000,1,0,Tiers,Collision,15,Jeudi,Soleil,Oui,Oui,Kouka,Mavoungou & Associés,DOL-01,Jaune,7,Non
+SIN-2026-00247,2025-02-11,2025-02-11,38,Femme,13,Citadine,Renault,Dolisie,1365000,0,1,Tiers,Sortie de route,2,Mardi,Brouillard,Non,Non,Nsona,Cabinet Horizon,BZV-02,Blanc,6,Non
+SIN-2026-00401,2025-12-04,2025-12-07,45,Femme,,Moto,Mitsubishi,Pointe-Noire,75000,3,0,Tous risques,Bris de glace,9,Jeudi,Soleil,Oui,Oui,Mabiala,Expertise Centrale,PNR-02,Vert,1,Non
+SIN-2026-00451,2025-10-14,2025-10-23,38,Femme,17,Camion,Ford,Brazzaville,2190000,9,0,Tiers,Vol,16,Mardi,Pluie,Non,Oui,Mouandza,Mavoungou & Associés,BZV-02,Blanc,15,Oui
+SIN-2026-00177,2025-08-22,2025-08-25,33,Homme,16,Moto,Hyundai,Ouesso,395000,3,98,Tous risques,Vol,22,Vendredi,Soleil,Non,Oui,Okemba,Cabinet Atlas,PNR-01,Bleu,29,Non
+SIN-2026-00507,2025-06-16,2025-06-17,33,Homme,14,Berline,Nissan,Brazzaville,1490000,1,2,Intermédiaire,Collision,21,Lundi,Pluie,Non,Non,Okemba,Cabinet Horizon,BZV-01,Jaune,4,Non
+SIN-2025-00546,2025-12-11,2025-12-13,42,Femme,26,4x4,Mitsubishi,Dolisie,1705000,2,1,Tous risques,Collision,2,Jeudi,Soleil,Non,Oui,Mabiala,Expert Congo,BZV-02,Rouge,8,Non
+SIN-2026-00235,2025-07-26,2025-07-29,33,Homme,1,4x4,Mitsubishi,Pointe-Noire,2380000,3,2,Tiers,Vol,14,Samedi,Soleil,Non,Oui,Ngoma,Expertise Centrale,BZV-01,Rouge,11,Non
+SIN-2025-00398,2026-03-17,2026-03-21,63,Homme,47,SUV,Toyota,Ouesso,435000,4,0,Tiers,Bris de glace,5,Mardi,Soleil,Oui,Oui,Mouandza,Expertise Centrale,PNR-01,Jaune,3,Non
+SIN-2026-00119,2026-04-02,2026-04-20,23,Femme,5,4x4,Toyota,Brazzaville,1745000,18,0,Tous risques,Vol,12,Jeudi,Soleil,Non,Oui,Massengo,Cabinet Atlas,PNR-02,Blanc,29,Non
+SIN-2026-00197,2026-04-18,2026-04-18,47,Homme,17,Citadine,Mitsubishi,NKAYI,205000,0,7,Tiers,Bris de glace,23,Samedi,Soleil,Non,Oui,Bouiti,Cabinet Atlas,NKY-01,Jaune,22,Non
+SIN-2026-00453,2025-03-28,2025-03-31,37,Homme,21,Berline,Kia,Pointe Noire,2200000,3,1,Tiers,Vol,12,Vendredi,Brouillard,Non,Oui,Ngoma,Cabinet Atlas,BZV-01,Rouge,23,Non
+SIN-2026-00489,2025-12-19,2025-12-19,37,Femme,5,Camion,Hyundai,Pointe-Noire,8785000,0,0,Tous risques,Incendie,5,Vendredi,Nuit claire,Oui,Oui,Kouka,Cabinet Horizon,BZV-01,Blanc,9,Non
+SIN-2026-00169,2025-10-08,2025-10-11,38,Homme,14,Berline,Toyota,Brazzaville,1415000,3,1,Tous risques,Collision,16,Mercredi,Soleil,Non,Oui,Kouka,Expert Congo,PNR-02,Rouge,10,Non
+SIN-2025-00418,2026-05-18,2026-05-28,34,Femme,2,Citadine,Mercedes,Nkayi,255000,10,1,Intermédiaire,Vandalisme,3,Lundi,Pluie,Oui,Oui,Ngoma,Expertise Centrale,PNR-02,Rouge,14,Non
+SIN-2026-00157,2026-02-21,2026-02-22,51,Femme,35,Citadine,Renault,Brazzaville,690000,1,0,Intermédiaire,Dégât naturel,7,Samedi,Soleil,Non,Non,Mabiala,Expert Congo,PNR-02,Bleu,5,Non
+SIN-2025-00184,2025-01-07,2025-01-07,66,Homme,50,Citadine,Mitsubishi,NKAYI,1465000,0,2,Tiers,Vol,7,Mardi,Nuit claire,Non,Oui,Massengo,Expertise Centrale,PNR-01,Blanc,35,Non
+SIN-2026-00095,2025-08-19,2025-08-19,26,Femme,6,Citadine,Suzuki,Pointe-Noire,445000,0,1,Tous risques,Collision,0,Mardi,Pluie,Oui,Non,Mouandza,Expertise Centrale,DOL-01,Vert,6,Non
+SIN-2025-00508,2026-02-15,2026-02-15,30,Femme,10,SUV,Toyota,Pointe-Noire,1465000,0,0,Tiers,Vandalisme,11,Dimanche,Soleil,Non,Non,Mabiala,Cabinet Horizon,PNR-01,Jaune,7,Non
+SIN-2026-00073,2025-05-01,2025-05-22,30,Homme,8,4x4,Peugeot,Pointe-Noire,2020000,21,0,Tiers,Collision,12,Jeudi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,PNR-02,Vert,1,Non
+SIN-2025-00292,2025-05-31,2025-06-01,56,Homme,40,4x4,Ford,Nkayi,2940000,1,1,Intermédiaire,Sortie de route,18,Samedi,Pluie,Non,Non,Mabiala,Cabinet Atlas,DOL-01,Rouge,14,Non
+SIN-2026-00441,2025-08-11,2025-08-12,31,Homme,12,SUV,Toyota,Dolisie,,1,0,Intermédiaire,Vol,17,Lundi,Soleil,Oui,Non,Massengo,Expert Congo,PNR-02,Bleu,11,Non
+SIN-2025-00004,2025-08-04,2025-08-07,31,Femme,0,SUV,Suzuki,Nkayi,1605000,3,0,Tous risques,Collision,4,Lundi,Soleil,Oui,Oui,Massengo,Expertise Centrale,DOL-01,Vert,12,Non
+SIN-2025-00182,2026-04-29,2026-05-16,44,Femme,27,SUV,Mitsubishi,Pointe-Noire,4385000,17,0,Tiers,Vol,5,Mercredi,Soleil,Non,Oui,Kouka,Mavoungou & Associés,NKY-01,Jaune,16,Non
+SIN-2025-00208,2025-06-03,2025-06-11,30,Femme,0,Moto,Kia,Brazzaville,130000,8,0,Intermédiaire,Vandalisme,16,Mardi,Pluie,Non,Oui,Nsona,Expertise Centrale,DOL-01,Blanc,5,Non
+SIN-2026-00567,2025-07-30,2025-08-23,43,Homme,20,4x4,Mercedes,Pointe-Noire,2890000,24,1,Tous risques,Dégât naturel,6,Mercredi,Orage,Oui,Non,Massengo,Mavoungou & Associés,PNR-01,Vert,17,Non
+SIN-2025-00226,2026-06-05,2026-06-08,39,Homme,23,Berline,Ford,Dolisie,1175000,3,2,Tous risques,Sortie de route,14,Vendredi,Brouillard,Non,Oui,Mouandza,Expertise Centrale,BZV-01,Blanc,20,Non
+SIN-2026-00125,2025-03-13,2025-03-26,54,Homme,38,SUV,Ford,Pointe-Noire,2725000,13,0,Tiers,Vol,23,Jeudi,Brouillard,Non,Oui,Kouka,Cabinet Horizon,PNR-01,Blanc,8,Oui
+SIN-2025-00124,2025-09-27,2025-10-03,38,Femme,15,Moto,Kia,Brazzaville,600000,6,0,Tous risques,Collision,23,Samedi,Soleil,Oui,Oui,Mabiala,Mavoungou & Associés,DOL-01,Bleu,15,Non
+SIN-2026-00299,2025-09-17,2025-09-23,42,Femme,12,4x4,Mercedes,Brazzaville,425000,6,0,Intermédiaire,Bris de glace,18,Mercredi,Pluie,Non,,Ngoma,Cabinet Atlas,DOL-01,Rouge,4,Non
+SIN-2025-00244,2026-05-03,2026-05-04,48,Homme,32,Utilitaire,Kia,Pointe-Noire,1700000,1,1,Intermédiaire,Collision,18,Dimanche,Soleil,Oui,Oui,Massengo,Cabinet Horizon,DOL-01,Rouge,8,Non
+SIN-2026-00273,2025-06-29,2025-06-29,21,Femme,0,Utilitaire,Hyundai,Brazzaville,0,0,1,Tiers,Bris de glace,17,Dimanche,Orage,Oui,Non,Massengo,Mavoungou & Associés,DOL-01,Rouge,1,Non
+SIN-2026-00139,2025-08-13,2025-08-15,37,Femme,21,Citadine,Toyota,Ouesso,1115000,2,0,Tiers,Sortie de route,21,Mercredi,Pluie,Oui,Non,Bouiti,Cabinet Atlas,PNR-02,Bleu,6,Non
+SIN-2026-00343,2025-01-21,2025-01-23,37,Femme,16,Berline,Nissan,Dolisie,3225000,2,5,Tiers,Incendie,2,Mardi,Nuit claire,Non,Oui,Mouandza,Expert Congo,BZV-01,Blanc,43,Non
+SIN-2025-00068,2026-03-26,2026-03-26,34,Femme,9,Moto,Toyota,Brazzaville,255000,0,1,Tous risques,Collision,17,Jeudi,Soleil,Oui,Non,Bouiti,Cabinet Horizon,DOL-01,Rouge,1,Non
+SIN-2026-00367,2025-07-22,2025-07-28,23,Homme,7,Citadine,Mercedes,Oyo,75000,6,0,Tiers,Bris de glace,17,Mardi,Soleil,Oui,Non,Mabiala,Mavoungou & Associés,BZV-02,Blanc,3,Non
+SIN-2026-00433,2026-05-30,2026-06-09,18,Femme,2,Citadine,Renault,Dolisie,1435000,10,1,Tous risques,Sortie de route,19,Samedi,Soleil,Non,Non,Okemba,Cabinet Horizon,NKY-01,Blanc,44,Non
+SIN-2025-00322,2025-12-07,2025-12-07,28,Femme,10,Utilitaire,Hyundai,Brazzaville,1680000,0,0,Tous risques,Sortie de route,12,Dimanche,Soleil,Non,Non,Mabiala,Expertise Centrale,NKY-01,Blanc,4,Non
+SIN-2026-00435,2026-01-04,2026-01-10,43,Homme,17,Tout-terrain,Mitsubishi,OYO,3990000,6,2,Tiers,Sortie de route,4,Dimanche,Orage,Oui,Non,Kouka,Mavoungou & Associés,BZV-02,Jaune,11,Non
+SIN-2026-00069,2026-04-17,2026-04-22,49,Femme,32,Camion,Peugeot,Pointe-Noire,17945000,5,0,Tous risques,Vol,14,Vendredi,Soleil,Non,Oui,Massengo,Expertise Centrale,NKY-01,Blanc,30,Oui
+SIN-2026-00133,2026-06-14,2026-06-16,57,Femme,41,Camion,Toyota,Pointe-Noire,485000,2,0,Intermédiaire,Bris de glace,22,Dimanche,Soleil,Non,Oui,Mouandza,Cabinet Horizon,DOL-01,Vert,2,Non
+SIN-2025-00420,2025-01-27,2025-01-29,50,Homme,34,Moto,Ford,PNR,425000,2,0,Tous risques,Collision,21,Lundi,Pluie,Oui,Non,Ngoma,Cabinet Horizon,BZV-01,Rouge,1,Non
+SIN-2025-00562,2025-01-03,2025-01-06,,Homme,32,Berline,Hyundai,Pointe-Noire,,3,1,Intermédiaire,Collision,1,Vendredi,Soleil,Non,Non,Bouiti,Expertise Centrale,BZV-01,Blanc,12,Non
+SIN-2026-00427,2026-05-31,2026-06-16,24,Homme,,SUV,Toyota,Pointe-Noire,1345000,16,1,Tous risques,Collision,9,Dimanche,Soleil,Non,Non,Okemba,Cabinet Horizon,PNR-01,Rouge,25,Non
+SIN-2026-00505,2026-04-04,2026-04-08,28,Femme,12,Citadine,Peugeot,Pointe-Noire,715000,4,0,Tiers,Collision,20,Samedi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,BZV-02,Jaune,6,Non
+SIN-2026-00407,2025-12-29,2026-01-04,15,Homme,26,Citadine,Hyundai,Ouesso,660000,6,0,Tiers,Sortie de route,3,Lundi,,Oui,Non,Okemba,Mavoungou & Associés,BZV-02,Rouge,1,Oui
+SIN-2025-00132,2025-09-06,2025-09-09,49,Homme,23,Utilitaire,Mitsubishi,Dolisie,2115000,3,0,Intermédiaire,Collision,6,Samedi,Orage,Oui,Non,Mabiala,Expertise Centrale,PNR-02,Vert,1,Non
+SIN-2026-00335,2025-03-19,2025-03-24,77,Femme,58,Camion,Renault,Pointe-Noire,3830000,5,0,Tous risques,Sortie de route,7,Mercredi,Orage,Non,Non,Okemba,Expertise Centrale,PNR-02,Bleu,8,Non
+SIN-2026-00201,2025-08-31,2025-09-03,44,Femme,55,Moto,Toyota,DOLISIE,565000,3,0,Tiers,Sortie de route,9,Dimanche,Soleil,Non,Non,Nsona,Cabinet Atlas,PNR-01,Rouge,1,Non
+SIN-2025-00156,2025-12-24,2026-01-04,33,Femme,17,Camion,Renault,Ouesso,3775000,11,0,Tous risques,Collision,6,Mercredi,Soleil,Oui,Oui,Mabiala,Cabinet Horizon,DOL-01,Rouge,6,Non
+SIN-2026-00545,2025-06-06,2025-06-08,56,Femme,36,Utilitaire,Kia,Pointe-Noire,235000,2,0,Tiers,Bris de glace,16,Vendredi,Nuit claire,Oui,Oui,Massengo,Cabinet Horizon,NKY-01,Bleu,4,Non
+SIN-2025-00106,2025-09-29,2025-09-29,34,Homme,14,Utilitaire,Toyota,Pointe-Noire,200000,0,0,Tiers,Bris de glace,11,Lundi,Nuit claire,Oui,Non,Nsona,Expertise Centrale,PNR-02,Rouge,9,Non
+SIN-2025-00024,2025-09-29,2025-10-08,43,Homme,27,Camion,Suzuki,Pointe-Noire,5320000,9,0,Tous risques,Collision,19,Lundi,Pluie,Non,Non,Bouiti,Expert Congo,BZV-01,Rouge,27,Non
+SIN-2026-00171,2025-02-18,2025-02-18,21,Femme,0,4x4,Mercedes,Brazzaville,735000,0,2,Intermédiaire,Dégât naturel,0,Mardi,Nuit claire,Non,Non,Bouiti,Cabinet Horizon,NKY-01,Rouge,3,Non
+SIN-2026-00173,2025-03-20,2025-03-22,51,Homme,31,Citadine,Hyundai,Pointe-Noire,290000,2,0,Tous risques,Vandalisme,16,Jeudi,Brouillard,Oui,Non,Okemba,Cabinet Atlas,PNR-02,Rouge,1,Non
+SIN-2026-00267,2026-02-14,2026-02-14,44,Femme,15,Moto,Hyundai,Nkayi,315000,0,1,Intermédiaire,Collision,16,Samedi,Pluie,Non,Non,Ngoma,Expertise Centrale,BZV-02,Vert,1,Non
+SIN-2025-00114,2025-01-19,2025-01-20,18,Femme,0,Berline,Mercedes,Brazzaville,90000,1,2,Tous risques,Bris de glace,11,Dimanche,Soleil,Oui,Oui,Nsona,Mavoungou & Associés,NKY-01,Bleu,1,Non
+SIN-2026-00363,2025-07-20,2025-07-20,39,Femme,13,4x4,Mitsubishi,Brazzaville,2325000,0,0,Tiers,Sortie de route,18,Dimanche,Pluie,Oui,Non,Bouiti,Mavoungou & Associés,PNR-02,Bleu,19,Non
+SIN-2026-00595,2025-05-14,2025-05-17,52,Femme,25,Camion,Toyota,Brazzaville,4710000,3,1,Tous risques,Collision,2,Mercredi,Soleil,Oui,Oui,Bouiti,Cabinet Atlas,BZV-01,Blanc,13,Non
+SIN-2025-00218,2026-01-20,2026-01-29,40,Homme,24,Berline,Mitsubishi,Ouesso,1225000,9,0,Intermédiaire,Collision,12,Mardi,Soleil,Non,Non,Nsona,Cabinet Horizon,DOL-01,Jaune,1,Non
+SIN-2026-00067,2025-03-01,2025-03-07,44,Homme,24,Utilitaire,Mitsubishi,Ouesso,825000,6,0,Tiers,Vandalisme,12,Samedi,Soleil,Oui,Oui,Mabiala,Cabinet Atlas,NKY-01,Bleu,20,Non
+SIN-2025-00544,2025-04-03,2025-04-09,47,Femme,31,4x4,Kia,Ouesso,2845000,6,0,Tiers,Dégât naturel,17,Jeudi,Soleil,Oui,Oui,Kouka,Expertise Centrale,DOL-01,Jaune,1,Non
+SIN-2025-00176,2025-10-30,2025-11-04,22,Homme,0,Berline,Hyundai,Brazzaville,950000,5,0,Tous risques,Collision,14,Jeudi,Soleil,Non,Oui,Ngoma,Cabinet Atlas,BZV-01,Jaune,6,Non
+SIN-2026-00415,2025-06-29,2025-07-01,31,Femme,5,Utilitaire,Nissan,Nkayi,2505000,2,0,Intermédiaire,Collision,1,Dimanche,Soleil,Oui,Oui,Ngoma,Cabinet Atlas,NKY-01,Jaune,1,Non
+SIN-2025-00356,2025-12-10,2025-12-11,44,Homme,53,Berline,Suzuki,Dolisie,1675000,1,0,Tiers,Collision,23,Mercredi,Soleil,Non,Oui,Mabiala,Expert Congo,NKY-01,Bleu,7,Non
+SIN-2025-00604,2025-04-04,2025-04-08,41,Femme,25,CITADINE,Toyota,Pointe-Noire,880000,4,2,Tiers,Collision,16,Vendredi,Pluie,Non,Non,Okemba,Cabinet Atlas,NKY-01,Jaune,20,Non
+SIN-2025-00100,2025-03-11,2025-03-14,30,Homme,7,Moto,Renault,Brazzaville,570000,3,0,Intermédiaire,Incendie,13,Mardi,Nuit claire,Oui,Oui,Ngoma,Expertise Centrale,PNR-01,Bleu,8,Non
+SIN-2025-00074,2025-06-10,2025-06-18,46,Femme,26,Citadine,Ford,Dolisie,145000,8,1,Tiers,Bris de glace,2,Mardi,,Oui,Non,Massengo,Mavoungou & Associés,PNR-01,Rouge,27,Non
+SIN-2026-00201,2025-08-31,2025-09-03,44,Femme,55,Moto,Toyota,DOLISIE,565000,3,0,Tiers,Sortie de route,9,Dimanche,Soleil,Non,Non,Nsona,Cabinet Atlas,PNR-01,Rouge,1,Non
+SIN-2026-00277,2026-05-18,2026-05-19,44,Homme,23,Citadine,Suzuki,Pointe-Noire,1755000,-5,1,Intermédiaire,Incendie,3,Lundi,Nuit claire,Non,Oui,Kouka,Mavoungou & Associés,NKY-01,Bleu,1,Non
+SIN-2025-00470,2025-12-16,2025-12-21,59,Femme,43,CITADINE,Suzuki,Brazzaville,1430000,5,1,Tous risques,Collision,20,Mardi,Soleil,Non,Oui,Ngoma,Expert Congo,PNR-02,Bleu,17,Non
+SIN-2026-00465,2026-04-07,2026-04-13,34,Femme,9,Utilitaire,Mitsubishi,Dolisie,410000,6,2,Tous risques,Vandalisme,15,Mardi,Soleil,Oui,Oui,Kouka,Mavoungou & Associés,PNR-02,Jaune,4,Oui
+SIN-2026-00099,2025-08-21,2025-08-25,54,Femme,27,4x4,Suzuki,Ouesso,7390000,4,2,Tous risques,Sortie de route,3,Jeudi,Nuit claire,Non,Oui,Massengo,Expert Congo,PNR-02,Bleu,45,Non
+SIN-2026-00295,2025-12-15,2025-12-17,25,Femme,5,Moto,Mitsubishi,Oyo,650000,2,2,Tous risques,Vol,15,Lundi,Soleil,Non,Oui,Bouiti,Mavoungou & Associés,NKY-01,Vert,31,Oui
+SIN-2026-00333,2025-11-07,2025-11-13,38,Homme,11,suv,Toyota,Nkayi,4530000,6,2,Tous risques,Sortie de route,21,Vendredi,Pluie,Non,Oui,Kouka,Cabinet Horizon,NKY-01,Rouge,19,Non
+SIN-2026-00467,2026-01-02,2026-01-03,58,Femme,42,Moto,Nissan,Nkayi,565000,1,3,Tiers,Vol,5,Vendredi,Nuit claire,Non,Oui,Ngoma,Expertise Centrale,NKY-01,Jaune,1,Non
+SIN-2025-00166,2026-06-08,2026-06-11,23,Homme,0,Utilitaire,Nissan,Dolisie,1630000,3,1,Intermédiaire,Collision,3,Lundi,Soleil,Oui,Oui,Bouiti,Expertise Centrale,BZV-01,Vert,23,Non
+SIN-2026-00265,2026-02-20,2026-02-27,37,Femme,21,Citadine,Peugeot,,800000,7,0,Tiers,Collision,4,Vendredi,Pluie,Oui,Oui,Okemba,Expert Congo,DOL-01,Blanc,11,Non
+SIN-2026-00283,2025-11-08,2025-11-20,49,Femme,27,Citadine,Renault,Braza,1520000,12,2,Tous risques,Vol,6,Samedi,Nuit claire,Oui,Oui,Bouiti,Mavoungou & Associés,DOL-01,Bleu,29,Non
+SIN-2026-00439,2026-04-16,2026-04-25,44,Femme,28,Camion,Peugeot,Brazza,7835000,9,3,Tous risques,Incendie,22,Jeudi,Nuit claire,Oui,Non,Kouka,Expert Congo,DOL-01,Blanc,32,Non
+SIN-2025-00308,2025-03-07,2025-03-10,31,Femme,6,Berline,Kia,Dolisie,1100000,3,0,Intermédiaire,Collision,10,Vendredi,Soleil,Non,Oui,Massengo,Cabinet Horizon,PNR-01,Vert,4,Non
+SIN-2025-00462,2025-04-19,2025-04-24,39,Homme,18,Moto,Toyota,Dolisie,710000,5,0,Tous risques,Vol,5,Samedi,Nuit claire,Non,Oui,Mabiala,Cabinet Horizon,BZV-02,Vert,14,Non
+SIN-2025-00020,2025-01-07,2025-01-12,47,Homme,31,Moto,Mitsubishi,Dolisie,400000,-2,0,Tous risques,Collision,3,Mardi,Pluie,Oui,Non,Nsona,Expert Congo,BZV-02,Jaune,3,Non
+SIN-2026-00281,2026-05-05,2026-05-11,39,Femme,19,SUV,Renault,Brazzaville,4390000,6,0,Tous risques,Incendie,7,Mardi,Soleil,Non,Oui,Bouiti,Cabinet Atlas,DOL-01,Jaune,9,Non
+SIN-2026-00079,2026-03-14,2026-03-14,24,Homme,2,4x4,Kia,Nkayi,,0,0,Tous risques,Collision,6,Samedi,Pluie,Non,Oui,Nsona,Expert Congo,BZV-01,Blanc,9,Non
+SIN-2026-00523,2026-02-18,2026-02-18,31,Homme,15,Berline,Nissan,Brazzaville,1160000,0,0,Intermédiaire,Collision,22,Mercredi,Soleil,Non,Oui,Massengo,Expertise Centrale,BZV-01,Rouge,1,Non
+SIN-2026-00303,2025-07-05,2025-07-05,46,Femme,14,Berline,Peugeot,BRAZZAVILLE,3370000,0,0,Tiers,Vol,1,Samedi,Soleil,Oui,Oui,Okemba,Mavoungou & Associés,PNR-02,Vert,10,Non
+SIN-2025-00412,2026-04-10,2026-04-12,21,Homme,0,Camion,Toyota,Nkayi,3090000,2,0,Tiers,Dégât naturel,6,Vendredi,Brouillard,Non,Oui,Mabiala,Expertise Centrale,DOL-01,Blanc,1,Non
+SIN-2026-00135,2026-03-09,2026-03-10,43,Femme,20,SUV,Hyundai,Brazzaville,840000,1,0,Tous risques,Vandalisme,0,Lundi,Soleil,Non,Non,Nsona,Expertise Centrale,PNR-02,Blanc,17,Non
+SIN-2026-00561,2025-11-10,2025-11-15,26,Homme,10,Utilitaire,Kia,Brazzaville,1255000,5,0,Intermédiaire,Collision,1,Lundi,Soleil,Non,Oui,Mabiala,Mavoungou & Associés,NKY-01,Bleu,11,Non
+SIN-2026-00473,2026-01-15,2026-01-23,49,Homme,30,Berline,Peugeot,Pointe-Noire,1320000,8,2,Intermédiaire,Vol,4,Jeudi,Orage,Oui,Oui,Nsona,Cabinet Horizon,BZV-02,Blanc,16,Non
+SIN-2026-00389,2026-06-03,2026-06-07,43,Homme,19,Utilitaire,Mitsubishi,Brazzaville,1000000,4,0,Tous risques,Sortie de route,23,Mercredi,Soleil,Non,Non,Mouandza,Expert Congo,NKY-01,Blanc,1,Non
+SIN-2026-00519,2025-04-25,2025-05-31,40,Homme,24,SUV,Ford,Oyo,2195000,36,0,Tous risques,Vol,13,Vendredi,Brouillard,Non,Oui,Kouka,Expertise Centrale,PNR-02,Rouge,68,Oui
+SIN-2025-00152,2025-05-16,2025-05-18,53,Homme,37,BERLINE,Suzuki,Pointe-Noire,115000,2,0,Intermédiaire,Bris de glace,0,Vendredi,Pluie,Oui,Non,Massengo,Expertise Centrale,PNR-02,Bleu,15,Non
+SIN-2025-00036,2025-01-01,2025-01-03,96,Femme,33,Utilitaire,Toyota,Oyo,3000000,2,0,Tous risques,Incendie,11,Mercredi,Orage,Non,Non,Mouandza,Cabinet Atlas,PNR-01,Rouge,1,Oui
+SIN-2025-00300,2025-06-18,2025-07-03,40,Homme,17,SUV,Mitsubishi,Dolisie,2995000,15,0,Intermédiaire,Dégât naturel,13,Mercredi,Soleil,Non,Non,Ngoma,Expert Congo,PNR-02,Jaune,2,Non
+SIN-2026-00425,2026-01-18,2026-01-21,49,Femme,21,Moto,Renault,Pointe-Noire,485000,3,1,Intermédiaire,Dégât naturel,14,Dimanche,Pluie,Oui,Oui,Bouiti,Cabinet Horizon,NKY-01,Blanc,1,Non
+SIN-2025-00330,2025-12-13,2025-12-13,43,Femme,26,Utilitaire,Mitsubishi,Nkayi,760000,0,0,Tiers,Vandalisme,4,Samedi,Soleil,Oui,Oui,Okemba,Cabinet Horizon,PNR-02,Blanc,1,Non
+SIN-2026-00113,2026-02-21,2026-02-21,46,Femme,14,4x4,Ford,Oyo,2180000,0,3,Tous risques,Collision,14,Samedi,Soleil,Oui,Oui,Okemba,Expertise Centrale,PNR-01,Jaune,10,Non
+SIN-2025-00084,2026-03-26,2026-04-16,19,Homme,0,Berline,Renault,Oyo,85000,21,0,Tous risques,Bris de glace,19,Jeudi,Soleil,Oui,Non,Kouka,Expert Congo,PNR-01,Vert,9,Non
+SIN-2025-00494,2026-01-12,2026-01-14,28,Homme,3,Camion,Ford,Ouesso,5085000,2,0,Intermédiaire,Collision,10,Lundi,Soleil,Non,Oui,Okemba,Mavoungou & Associés,DOL-01,Rouge,7,Non
+SIN-2026-00153,2025-11-06,2025-11-20,21,Homme,2,Utilitaire,Renault,Pointe-Noire,1570000,14,3,Tiers,Vandalisme,22,Jeudi,Pluie,Non,Oui,Ngoma,Expert Congo,PNR-02,Vert,37,Non
+SIN-2025-00096,2026-05-12,2026-05-19,18,Homme,2,Citadine,Kia,Ouesso,600000,7,0,Tiers,Sortie de route,19,Mardi,Pluie,Oui,Oui,Massengo,Cabinet Horizon,PNR-01,Vert,1,Non
+SIN-2025-00492,2025-07-11,2025-07-11,36,Homme,20,Moto,Ford,Brazzaville,315000,0,0,Tous risques,Collision,20,Vendredi,Orage,Oui,Oui,Okemba,Expertise Centrale,PNR-01,Vert,14,Non
+SIN-2025-00242,2025-08-18,2025-08-28,32,Homme,12,Berline,Toyota,Pointe-Noire,1215000,10,0,Tous risques,Sortie de route,15,Lundi,Soleil,Non,Oui,Nsona,Expertise Centrale,BZV-01,Blanc,8,Non
+SIN-2026-00127,2025-07-11,2025-07-20,49,Femme,28,Utilitaire,Kia,,285000,9,5,Intermédiaire,Bris de glace,9,Vendredi,Soleil,Oui,Oui,Okemba,Mavoungou & Associés,DOL-01,Jaune,17,Oui
+SIN-2025-00274,2026-06-15,2026-06-27,18,Homme,1,SUV,Mercedes,Brazzaville,865000,12,1,Intermédiaire,Vandalisme,7,Lundi,Nuit claire,Oui,Oui,Mabiala,Mavoungou & Associés,DOL-01,Jaune,4,Non
+SIN-2026-00305,2026-03-01,2026-03-01,59,Homme,35,MOTO,Ford,Pointe-Noire,345000,0,0,Tous risques,Vandalisme,13,Dimanche,Soleil,Non,Non,Mabiala,Mavoungou & Associés,NKY-01,Rouge,5,Non
+SIN-2026-00385,2025-08-07,2025-08-09,47,Homme,26,Moto,Peugeot,Braza,1070000,2,0,Intermédiaire,Incendie,11,Jeudi,Soleil,Non,Oui,Bouiti,Cabinet Atlas,BZV-02,Rouge,11,Non
+SIN-2026-00075,2025-08-22,2025-08-30,68,Femme,52,Utilitaire,Suzuki,Brazzaville,820000,8,0,Tiers,Vandalisme,0,Vendredi,Orage,Non,Oui,Bouiti,Mavoungou & Associés,NKY-01,Blanc,1,Oui
+SIN-2026-00437,2025-01-04,2025-01-05,,Femme,3,Berline,Peugeot,Dolisie,1500000,1,1,Tiers,Sortie de route,17,Samedi,Pluie,Oui,Oui,Bouiti,Expert Congo,NKY-01,Rouge,1,Non
+SIN-2025-00310,2026-02-05,2026-02-05,46,Homme,30,Berline,Kia,Brazzaville,1075000,0,0,Tous risques,Collision,17,Jeudi,Pluie,Non,Non,Okemba,Cabinet Horizon,NKY-01,Rouge,6,Non
+SIN-2026-00351,2025-11-09,2025-11-10,14,Homme,10,Moto,Renault,Ouesso,135000,1,0,Tiers,Vandalisme,3,Dimanche,Brouillard,Non,Oui,Bouiti,Mavoungou & Associés,BZV-02,Rouge,6,Non
+SIN-2025-00314,2025-05-23,2025-05-25,39,Femme,23,Moto,Toyota,Brazzaville,200000,2,0,Tiers,Vandalisme,2,Vendredi,Soleil,Non,Oui,Bouiti,Mavoungou & Associés,BZV-02,Bleu,9,Oui
+SIN-2025-00434,2026-02-04,2026-02-06,22,Femme,0,Citadine,Toyota,Brazzaville,595000,2,1,Intermédiaire,Sortie de route,9,Mercredi,Brouillard,Non,Non,Massengo,Mavoungou & Associés,PNR-01,Blanc,12,Non
+SIN-2025-00198,2025-03-07,2025-03-12,35,Homme,0,Berline,Mitsubishi,Brazzaville,1315000,5,0,Intermédiaire,Vol,6,Vendredi,Pluie,Oui,Oui,Ngoma,Cabinet Atlas,NKY-01,Jaune,1,Non
+SIN-2025-00136,2026-03-31,2026-04-03,54,Homme,32,Camion,Ford,Brazzaville,4295000,3,0,Tous risques,Vandalisme,3,Mardi,Pluie,Oui,Non,Okemba,Mavoungou & Associés,PNR-01,Blanc,6,Non
+SIN-2026-00543,2025-09-15,2025-09-22,40,Homme,23,Utilitaire,Toyota,Brazzaville,1625000,7,0,Tiers,Sortie de route,6,Lundi,Soleil,Oui,Oui,Mabiala,Cabinet Horizon,PNR-02,Vert,1,Non
+SIN-2025-00404,2025-02-21,2025-03-17,36,Femme,20,Citadine,Renault,Pointe-Noire,910000,24,0,Intermédiaire,Sortie de route,9,Vendredi,Pluie,Oui,Non,Bouiti,Expertise Centrale,PNR-01,Jaune,21,Non
+SIN-2026-00215,2026-01-03,2026-01-04,22,Homme,0,Citadine,Suzuki,Brazzaville,2205000,1,0,Tous risques,Vol,0,Samedi,Pluie,Oui,Oui,Ngoma,Cabinet Horizon,PNR-02,Bleu,14,Non
+SIN-2025-00502,2025-12-03,2025-12-07,43,Femme,16,Utilitaire,Kia,Brazzaville,2170000,4,0,Tous risques,Sortie de route,16,Mercredi,Soleil,Non,Oui,Nsona,Expertise Centrale,BZV-01,Bleu,1,Non
+SIN-2025-00102,2026-02-15,2026-02-15,26,Homme,7,Citadine,Kia,Dolisie,1030000,0,0,Tiers,Dégât naturel,11,Dimanche,Soleil,Oui,Oui,Bouiti,Expert Congo,DOL-01,Rouge,6,Non
+SIN-2025-00014,2026-03-20,2026-03-25,22,Femme,0,SUV,Kia,Pointe-Noire,4955000,5,1,Intermédiaire,Incendie,14,Vendredi,Soleil,Oui,Oui,Ngoma,Expertise Centrale,NKY-01,Vert,1,Non
+SIN-2025-00456,2025-09-08,2025-09-12,50,Homme,29,Camion,Peugeot,Dolisie,6110000,4,2,Tous risques,Vol,22,Lundi,Soleil,Oui,Oui,Okemba,Cabinet Atlas,PNR-01,Jaune,20,Non
+SIN-2025-00246,2025-05-22,2025-05-28,23,Homme,7,Berline,Suzuki,Brazzaville,1890000,6,2,Tiers,Vol,15,Jeudi,Orage,Non,Oui,Bouiti,Expert Congo,NKY-01,Jaune,1,Non
+SIN-2026-00063,2025-09-20,2025-09-24,43,Femme,23,SUV,Peugeot,Pointe-Noire,3450000,4,1,Tous risques,Vol,3,Samedi,,Non,Oui,Kouka,Expertise Centrale,PNR-01,Jaune,25,Non
+SIN-2025-00086,2025-08-24,2025-08-24,30,Homme,8,SUV,Nissan,Brazzaville,2325000,0,0,Tous risques,Sortie de route,21,Dimanche,Soleil,Oui,Non,Bouiti,Expert Congo,BZV-01,Rouge,1,Non
+SIN-2026-00315,2025-06-12,2025-06-15,33,Femme,6,Moto,Toyota,Pointe-Noire,75000,3,0,Tous risques,Bris de glace,14,Jeudi,Soleil,Non,Non,,Cabinet Horizon,BZV-02,Jaune,1,Non
+SIN-2026-00093,2025-09-07,2025-09-12,39,Homme,23,Utilitaire,Peugeot,Pointe-Noire,225000,5,2,Tous risques,Bris de glace,13,Dimanche,Soleil,Oui,Non,Nsona,Mavoungou & Associés,NKY-01,Jaune,1,Non
+SIN-2025-00158,2026-02-28,2026-03-03,37,Homme,12,Citadine,Mercedes,Brazzaville,80000,3,3,Tiers,Bris de glace,3,Samedi,Pluie,Non,Oui,Massengo,Expert Congo,PNR-01,Jaune,27,Non
+SIN-2025-00246,2025-05-22,2025-05-28,23,Homme,7,Berline,Suzuki,Brazzaville,1890000,6,2,Tiers,Vol,15,Jeudi,Orage,Non,Oui,Bouiti,Expert Congo,NKY-01,Jaune,1,Non
+SIN-2026-00159,2026-05-26,2026-06-03,35,Homme,9,Berline,Hyundai,Brazzaville,740000,8,1,Tiers,Collision,18,Mardi,Orage,Oui,Oui,Nsona,Expertise Centrale,PNR-01,Rouge,8,Non
+SIN-2025-00298,2025-08-01,2025-08-01,33,Homme,16,4x4,Mitsubishi,Pointe-Noire,3300000,0,1,Intermédiaire,Incendie,16,Vendredi,Soleil,Oui,Oui,Mouandza,Expertise Centrale,BZV-01,Blanc,1,Non
+SIN-2025-00390,2025-06-28,2025-07-01,38,Femme,5,SUV,Mercedes,Brazzaville,2055000,3,0,Tiers,Collision,6,Samedi,Soleil,Oui,Oui,Ngoma,Cabinet Atlas,NKY-01,Jaune,6,Non
+SIN-2026-00489,2025-12-19,2025-12-19,37,Femme,5,Camion,Hyundai,Pointe-Noire,8785000,0,0,Tous risques,Incendie,5,Vendredi,Nuit claire,Oui,Oui,Kouka,Cabinet Horizon,BZV-01,Blanc,9,Non
+SIN-2025-00370,2026-01-24,2026-01-26,34,Homme,18,Citadine,Suzuki,,630000,2,0,Intermédiaire,Sortie de route,5,Samedi,Pluie,Oui,Non,Nsona,Cabinet Atlas,PNR-02,Rouge,1,Non
+SIN-2026-00395,2025-01-10,2025-01-11,37,Homme,21,SUV,Nissan,Brazzaville,4820000,1,3,Intermédiaire,Vol,9,Vendredi,Pluie,Non,Oui,Mouandza,Mavoungou & Associés,DOL-01,Vert,10,Non
+SIN-2025-00422,2026-04-14,2026-04-14,45,Femme,25,SUV,Suzuki,BZV,1075000,0,6,Tous risques,Collision,19,Mardi,Pluie,Non,Non,Mabiala,Mavoungou & Associés,PNR-01,Vert,27,Non
+SIN-2025-00386,2025-11-24,2025-12-15,60,Homme,66,Utilitaire,Kia,Pointe-Noire,1755000,21,0,Intermédiaire,Collision,16,Lundi,Pluie,Oui,Oui,Kouka,Expertise Centrale,DOL-01,Vert,8,Oui
+SIN-2025-00190,2026-02-01,2026-02-14,52,Femme,23,Utilitaire,Hyundai,Pointe-Noire,1155000,13,0,Tiers,Collision,14,Dimanche,Orage,Oui,Non,Okemba,Cabinet Horizon,PNR-01,Jaune,1,Non
+SIN-2026-00129,2026-05-23,2026-06-04,22,Femme,6,SUV,Nissan,Nkayi,1505000,12,2,Tous risques,Collision,20,Samedi,Pluie,Non,Non,Nsona,Expert Congo,DOL-01,Jaune,17,Non
+SIN-2026-00227,2025-07-09,2025-07-12,38,Homme,22,Camion,Toyota,Brazzaville,5535000,3,0,Tiers,Sortie de route,0,Mercredi,Soleil,Oui,Oui,Kouka,Mavoungou & Associés,NKY-01,Blanc,1,Non
+SIN-2025-00216,2026-06-11,2026-06-19,21,Femme,0,Citadine,Renault,Pointe-Noire,340000,8,1,Tiers,Collision,2,Jeudi,Soleil,Non,Non,Okemba,Mavoungou & Associés,DOL-01,Jaune,6,Non
+SIN-2025-00416,2026-05-25,2026-05-29,37,Homme,11,Moto,Hyundai,Oyo,820000,4,1,Intermédiaire,Incendie,9,Lundi,Soleil,Oui,Non,Mouandza,Cabinet Horizon,NKY-01,Blanc,11,Non
+SIN-2026-00417,2025-10-03,2025-10-04,29,Femme,3,SUV,Toyota,Ouesso,2525000,1,0,Tous risques,Collision,15,Vendredi,Soleil,Non,Oui,Nsona,Cabinet Atlas,NKY-01,Rouge,9,Non
+SIN-2025-00090,2026-04-11,2026-04-11,18,Femme,0,Berline,Suzuki,Oyo,1090000,0,0,Tiers,Vol,4,Samedi,Soleil,,Oui,Okemba,Mavoungou & Associés,PNR-01,Vert,7,Non
+SIN-2025-00428,2025-01-31,2025-01-31,49,Homme,29,Berline,Suzuki,Oyo,1440000,0,2,Tiers,Collision,5,Vendredi,Soleil,Non,,Bouiti,Expertise Centrale,BZV-01,Blanc,1,Oui
+SIN-2025-00620,2025-08-03,2025-08-09,48,Femme,,Camion,Ford,Pointe-Noire,1450000,6,0,Intermédiaire,Collision,23,Dimanche,Soleil,Non,Oui,Ngoma,Expert Congo,NKY-01,Rouge,7,Non
+SIN-2026-00175,2025-07-02,2025-07-20,42,Homme,26,Camion,Mitsubishi,Brazzaville,4590000,18,1,Intermédiaire,Dégât naturel,4,Mercredi,Brouillard,Non,Oui,Ngoma,Cabinet Atlas,BZV-01,Bleu,13,Non
+SIN-2025-00610,2025-07-17,2025-07-21,23,Homme,6,Camion,Suzuki,Pointe-Noire,2555000,4,0,Intermédiaire,Collision,11,Jeudi,Brouillard,Non,Oui,Ngoma,Expertise Centrale,DOL-01,Vert,1,Non
+SIN-2025-00008,2025-04-21,2025-04-21,22,Femme,6,Utilitaire,Mercedes,Pointe-Noire,1610000,0,1,Intermédiaire,Collision,9,Lundi,Pluie,Non,Non,Kouka,Expert Congo,NKY-01,Vert,9,Non
+SIN-2025-00286,2026-01-20,2026-01-21,24,Femme,2,SUV,Hyundai,Pointe-Noire,4865000,1,1,Tous risques,Vol,16,Mardi,Nuit claire,Oui,Oui,Okemba,Cabinet Atlas,BZV-01,Vert,11,Non
+SIN-2025-00500,2025-02-12,2025-02-20,37,Homme,21,Berline,Renault,Dolisie,565000,8,0,Tous risques,Collision,9,Mercredi,Soleil,Oui,Oui,Kouka,Expertise Centrale,PNR-01,Jaune,1,Non
+SIN-2026-00585,2026-04-17,2026-04-26,33,Homme,37,Berline,Nissan,Pte-Noire,1425000,9,5,Tous risques,Collision,10,Vendredi,Soleil,Oui,Non,Massengo,Cabinet Atlas,PNR-02,Blanc,42,Non
+SIN-2025-00032,2025-07-02,2025-07-04,47,Homme,26,Citadine,Peugeot,Brazzaville,550000,2,1,Tiers,Collision,17,Mercredi,Soleil,Oui,Oui,Kouka,Expertise Centrale,BZV-01,Rouge,3,Non
+SIN-2026-00105,2025-01-01,2025-01-01,41,Homme,25,Citadine,Ford,Pointe-Noire,905000,0,1,Tiers,Collision,0,Mercredi,Soleil,Non,Oui,Ngoma,Cabinet Atlas,DOL-01,Bleu,1,Non
+SIN-2025-00450,2025-04-02,2025-04-02,34,Homme,15,Citadine,Toyota,Nkayi,530000,0,0,Tiers,Collision,23,Mercredi,Soleil,Non,Non,Okemba,Mavoungou & Associés,PNR-01,Rouge,9,Non
+SIN-2025-00044,2025-04-11,2025-04-20,64,Homme,44,Citadine,Mitsubishi,Pointe-Noire,740000,9,1,Tiers,Collision,12,Vendredi,Nuit claire,,Non,Kouka,Cabinet Atlas,NKY-01,Vert,1,Non
+SIN-2025-00082,2026-01-25,2026-01-26,18,Homme,0,Citadine,Suzuki,Pointe-Noire,500000,1,0,Intermédiaire,Collision,14,Dimanche,Soleil,Non,Non,Ngoma,Expertise Centrale,BZV-01,Vert,1,Non
+SIN-2025-00506,2026-03-28,2026-04-02,47,Homme,,SUV,Mitsubishi,OYO,2825000,5,2,Tous risques,Sortie de route,5,Samedi,Orage,Oui,Non,Ngoma,Expert Congo,NKY-01,Rouge,12,Non
+SIN-2026-00037,2025-04-20,2025-04-25,34,Homme,9,Berline,Toyota,Nkayi,165000,5,1,Tous risques,Bris de glace,14,Dimanche,Soleil,Non,Non,Nsona,Cabinet Horizon,BZV-02,Jaune,18,Non
+SIN-2025-00474,2026-04-26,2026-04-30,45,Femme,20,Utilitaire,Nissan,Pointe-Noire,1485000,4,0,Intermédiaire,Dégât naturel,8,Dimanche,Orage,Non,Non,Mouandza,Cabinet Atlas,DOL-01,Bleu,3,Non
+SIN-2025-00278,2025-09-08,2025-09-18,29,Femme,7,Moto,Kia,PNR,425000,10,0,Tous risques,Collision,6,Lundi,Soleil,,Oui,Nsona,Mavoungou & Associés,DOL-01,Jaune,4,Non
+SIN-2025-00460,2025-08-08,2025-08-19,43,Femme,26,Camion,Hyundai,POINTE-NOIRE,2175000,11,1,Tous risques,Collision,7,Vendredi,Soleil,Oui,Oui,Bouiti,Expertise Centrale,NKY-01,Rouge,15,Non
+SIN-2026-00471,2025-08-27,2025-09-06,49,Femme,32,Utilitaire,Kia,Pointe-Noire,2530000,10,0,Tous risques,Vol,8,Mercredi,Pluie,Non,Oui,Kouka,Cabinet Horizon,PNR-01,Rouge,35,Non
+SIN-2025-00204,2026-03-03,2026-03-07,38,Femme,16,SUV,Kia,Dolisie,4375000,4,0,Tous risques,Incendie,3,Mardi,Soleil,Oui,Oui,Mouandza,Expertise Centrale,NKY-01,Blanc,1,Non
+SIN-2026-00569,2026-01-22,2026-01-26,44,Femme,28,Utilitaire,Renault,Brazzaville,365000,4,0,Tiers,Bris de glace,3,Jeudi,Pluie,Oui,Non,Nsona,Cabinet Horizon,DOL-01,Vert,9,Non
+SIN-2025-00486,2025-11-06,2025-11-06,18,Femme,2,Citadine,Peugeot,Pointe-Noire,725000,0,1,Tous risques,Collision,8,Jeudi,Soleil,Oui,Non,Mouandza,Expertise Centrale,PNR-02,Bleu,7,Non
+SIN-2026-00369,2025-10-20,2025-10-23,36,Femme,20,Berline,Suzuki,Brazzaville,1065000,3,1,Tiers,Sortie de route,22,Lundi,Pluie,Non,Non,Mouandza,Cabinet Horizon,DOL-01,Bleu,3,Non
+SIN-2025-00438,2026-01-18,2026-01-22,39,Femme,10,SUV,Suzuki,Pointe-Noire,5405000,4,0,Tous risques,Vol,9,Dimanche,Brouillard,Oui,Oui,Mabiala,Expertise Centrale,PNR-02,Bleu,12,Non
+SIN-2026-00411,2026-03-19,2026-03-24,30,Homme,11,Moto,Peugeot,Nkayi,2065000,5,0,Intermédiaire,Incendie,8,Jeudi,Soleil,Non,Oui,Mabiala,Expert Congo,PNR-02,Jaune,2,Non
+SIN-2025-00240,2025-01-10,2025-01-18,43,Homme,20,Citadine,Mercedes,Pointe-Noire,475000,8,2,Tiers,Collision,2,Vendredi,Soleil,Non,Non,Mouandza,Cabinet Atlas,NKY-01,Blanc,15,Oui
+SIN-2026-00261,2026-01-29,2026-02-04,52,Homme,36,Citadine,Kia,Brazzaville,955000,6,3,Intermédiaire,Sortie de route,20,Jeudi,Soleil,Non,Oui,Mouandza,Expertise Centrale,PNR-02,Blanc,23,Oui
+SIN-2025-00316,2025-05-13,2025-05-17,26,Homme,6,Utilitaire,Nissan,Pointe-Noire,1155000,4,0,Tiers,Incendie,12,Mardi,Pluie,Oui,Non,Massengo,Expertise Centrale,BZV-02,Jaune,1,Non
+SIN-2025-00572,2026-01-06,2026-01-07,62,Femme,46,Moto,Hyundai,Brazzaville,580000,1,3,Tiers,Vol,12,Mardi,Pluie,Oui,Oui,Nsona,Expertise Centrale,BZV-02,Bleu,18,Non
+SIN-2026-00593,2025-04-18,2025-04-18,40,Homme,15,Citadine,Mitsubishi,Dolisie,75000,0,0,Tiers,Bris de glace,1,Vendredi,Pluie,Non,Non,Mouandza,Cabinet Atlas,DOL-01,Jaune,2,Non
+SIN-2026-00059,2025-04-30,2025-05-24,38,Homme,9,Berline,Renault,Pointe-Noire,260000,24,1,Tous risques,Bris de glace,17,Mercredi,Nuit claire,Non,Non,Kouka,Mavoungou & Associés,DOL-01,Rouge,25,Oui
+SIN-2025-00052,2025-11-23,2025-11-24,20,Homme,2,Citadine,Nissan,Brazzaville,85000,1,0,Tous risques,Bris de glace,14,Dimanche,Soleil,Oui,Non,Massengo,Mavoungou & Associés,PNR-01,Bleu,1,Non
+SIN-2025-00588,2025-08-12,2025-08-19,18,Homme,0,Camion,Nissan,Brazzaville,6000000,7,0,Tiers,Vol,22,Mardi,Pluie,Non,Oui,Bouiti,Expertise Centrale,BZV-01,Vert,21,Oui
+SIN-2025-00374,2025-11-13,2025-11-24,38,Femme,13,Berline,Kia,Oyo,1595000,11,1,Intermédiaire,Dégât naturel,21,Jeudi,Nuit claire,Non,Oui,Mouandza,Expertise Centrale,BZV-01,Rouge,10,Non
+SIN-2026-00069,2026-04-17,2026-04-22,49,Femme,32,Camion,Peugeot,Pointe-Noire,17945000,5,0,Tous risques,Vol,14,Vendredi,Soleil,Non,Oui,Massengo,Expertise Centrale,NKY-01,Blanc,30,Oui
+SIN-2026-00601,2025-02-10,2025-02-13,32,Femme,0,Berline,Mitsubishi,Brazzaville,2555000,3,1,Intermédiaire,Incendie,0,Lundi,Soleil,Non,Oui,Ngoma,Expert Congo,BZV-02,Bleu,21,Oui
+SIN-2025-00518,2025-06-01,2025-06-03,55,Femme,17,Utilitaire,Mercedes,Pointe-Noire,800000,2,0,Tiers,Vandalisme,5,Dimanche,Soleil,Oui,Non,Okemba,Expert Congo,BZV-01,Rouge,3,Non
+SIN-2026-00317,2025-10-03,2025-10-14,39,Homme,23,SUV,Hyundai,Brazzaville,5060000,11,4,Tous risques,Vol,15,Vendredi,Nuit claire,Non,Oui,Mouandza,Cabinet Atlas,PNR-01,Jaune,74,Oui
+SIN-2026-00301,2026-02-02,2026-02-05,49,Femme,33,SUV,Hyundai,Pointe-Noire,1735000,3,2,Tiers,Collision,22,Lundi,Soleil,Non,Non,Mouandza,Mavoungou & Associés,DOL-01,Vert,13,Non
+SIN-2025-00062,2026-01-08,2026-01-09,51,Homme,33,Citadine,Hyundai,Ouesso,370000,1,1,Intermédiaire,Collision,20,Jeudi,Pluie,Non,Oui,Okemba,Mavoungou & Associés,PNR-01,Bleu,9,Non
+SIN-2025-00066,2025-11-16,2025-11-22,36,Homme,19,Citadine,Renault,Pointe-Noire,1080000,6,0,Tous risques,Sortie de route,12,Dimanche,Soleil,Oui,Non,Nsona,Cabinet Atlas,PNR-01,Bleu,16,Non
+SIN-2025-00400,2025-04-27,2025-05-09,37,Homme,18,CITADINE,Peugeot,Nkayi,685000,12,2,Tiers,Sortie de route,7,Dimanche,Soleil,Oui,Non,Nsona,Expert Congo,NKY-01,Vert,1,Non
+SIN-2026-00345,2025-05-10,2025-05-11,37,Femme,6,Berline,Kia,Dolisie,2870000,1,0,Tiers,Sortie de route,17,Samedi,Soleil,Non,Oui,Bouiti,Cabinet Atlas,BZV-02,Jaune,1,Non
+SIN-2025-00512,2025-02-03,2025-02-04,43,Homme,23,SUV,Renault,Brazzaville,2865000,1,0,Tiers,Sortie de route,8,Lundi,Brouillard,Oui,Non,Mouandza,Mavoungou & Associés,PNR-01,Bleu,1,Non
+SIN-2026-00237,2025-01-11,2025-01-13,26,Femme,10,Berline,Peugeot,Pointe-Noire,980000,2,2,Tous risques,Collision,4,Samedi,Pluie,Oui,Non,Okemba,Mavoungou & Associés,DOL-01,Bleu,13,Non
+SIN-2026-00199,2025-06-25,2025-07-05,46,Homme,19,Utilitaire,Toyota,Dolisie,2435000,10,0,Tous risques,Collision,8,Mercredi,Nuit claire,Non,Oui,Okemba,Cabinet Atlas,BZV-02,Vert,1,Non
+SIN-2025-00072,2026-05-15,2026-05-29,45,Homme,23,4x4,Renault,Brazzaville,1505000,14,1,Intermédiaire,Collision,19,Vendredi,Orage,Non,Non,Okemba,Expert Congo,PNR-02,Jaune,18,Non
+SIN-2026-00019,2026-06-06,2026-06-09,41,Femme,,4x4,Ford,Brazzaville,4255000,3,4,Tiers,Dégât naturel,6,Samedi,Soleil,Non,Non,Mabiala,Cabinet Atlas,PNR-02,Blanc,14,Oui
+SIN-2026-00323,2026-02-06,2026-02-06,31,Homme,0,Berline,Hyundai,Ouesso,2230000,0,0,Tous risques,Collision,4,Vendredi,Brouillard,Non,Oui,Okemba,Expertise Centrale,BZV-02,Jaune,1,Non
+SIN-2025-00162,2025-08-21,2025-08-24,42,Homme,22,Utilitaire,Mercedes,Pointe-Noire,1205000,3,1,Intermédiaire,Collision,19,Jeudi,Soleil,Non,Oui,Nsona,Expertise Centrale,NKY-01,Jaune,15,Oui
+SIN-2026-00445,2026-06-09,2026-06-14,37,Femme,18,Berline,Nissan,Brazzaville,1280000,5,0,Tous risques,Collision,19,Mardi,Pluie,Non,Non,Mabiala,Cabinet Horizon,DOL-01,Rouge,9,Non
+SIN-2026-00003,2026-06-09,2026-06-12,36,Femme,11,Berline,Kia,Dolisie,635000,3,0,Tiers,Vandalisme,20,Mardi,Brouillard,Non,Non,Mabiala,Expert Congo,BZV-02,Bleu,16,Oui
+SIN-2025-00582,2025-10-07,2025-10-12,18,Homme,0,Camion,Nissan,Brazzaville,7645000,5,2,Tous risques,Vol,16,Mardi,Nuit claire,Non,Oui,Okemba,Cabinet Horizon,BZV-01,Vert,36,Oui
+SIN-2026-00539,2026-02-02,2026-02-07,29,Homme,8,Berline,Ford,Brazzaville,900000,5,0,Tiers,Collision,23,Lundi,Soleil,Oui,Non,Mabiala,Cabinet Horizon,PNR-01,Bleu,3,Non
+SIN-2025-00598,2025-08-02,2025-08-02,32,Homme,4,Citadine,Hyundai,Pointe-Noire,1710000,0,1,Tiers,Incendie,2,Samedi,Soleil,Oui,Oui,Ngoma,Mavoungou & Associés,NKY-01,Bleu,13,Non
+SIN-2025-00344,2025-04-10,2025-05-01,47,Homme,23,Berline,Peugeot,Ouesso,940000,21,2,Tiers,Collision,15,Jeudi,Pluie,Non,Oui,Mouandza,Cabinet Atlas,DOL-01,Vert,30,Non
+SIN-2026-00499,2025-04-23,2025-04-25,52,Homme,34,Citadine,Kia,Brazzaville,640000,2,0,Intermédiaire,Dégât naturel,22,Mercredi,Soleil,,Oui,Bouiti,Expertise Centrale,BZV-01,Jaune,11,Non
+SIN-2025-00010,2026-01-31,2026-02-21,25,Femme,0,Berline,Mitsubishi,Ouesso,1185000,21,0,Intermédiaire,Collision,5,Samedi,Pluie,Oui,Non,Ngoma,Expertise Centrale,DOL-01,Blanc,13,Non
+SIN-2025-00414,2025-01-11,2025-01-11,31,Homme,5,Berline,Peugeot,Brazzaville,1165000,0,4,Intermédiaire,Dégât naturel,18,Samedi,Nuit claire,Oui,Oui,Nsona,Cabinet Atlas,DOL-01,Vert,5,Non
+SIN-2026-00475,2025-04-15,2025-04-21,48,Femme,16,Berline,Suzuki,Pointe-Noire,230000,6,0,Tous risques,Bris de glace,2,Mardi,Soleil,Non,Non,Massengo,Mavoungou & Associés,PNR-01,Bleu,19,Non
+SIN-2026-00391,2025-09-14,2025-09-15,40,Homme,14,Citadine,Renault,Pointe-Noire,580000,1,0,Tous risques,Collision,8,Dimanche,Soleil,Non,Non,Nsona,Cabinet Atlas,DOL-01,Vert,1,Non
+SIN-2026-00163,2025-05-10,2025-05-11,41,Femme,9,Moto,Mitsubishi,Brazzaville,75000,1,1,Tous risques,Bris de glace,7,Samedi,Orage,Oui,Oui,Massengo,Mavoungou & Associés,PNR-01,Rouge,1,Non
+SIN-2026-00271,2025-04-16,2025-04-17,37,Homme,21,SUV,Peugeot,Pointe-Noire,585000,1,0,Intermédiaire,Bris de glace,7,Mercredi,Pluie,Oui,Oui,Nsona,Mavoungou & Associés,BZV-02,Rouge,1,Non
+SIN-2025-00442,2026-01-30,2026-02-14,49,Femme,33,Moto,Kia,Pointe-Noire,250000,15,0,Intermédiaire,Collision,5,Vendredi,Soleil,Non,Non,Massengo,Cabinet Atlas,PNR-01,Blanc,3,Non
+SIN-2025-00294,2025-04-24,2025-05-08,25,Femme,3,Citadine,Suzuki,Pointe-Noire,1305000,14,0,Tiers,Vol,16,Jeudi,Soleil,Non,Oui,Kouka,Expertise Centrale,BZV-01,Rouge,3,Non
